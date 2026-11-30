@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI・DX業務効率化 社内検討会議サマリーレポート（AIFIT 久保様共有用）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+
+    <!-- 1. ヘッダーエリア -->
+    <header class="bg-gradient-to-r from-indigo-700 via-blue-700 to-sky-600 rounded-2xl p-6 sm:p-10 text-white shadow-lg">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full tracking-wider">MEETING ANALYTICS REPORT</span>
+          <span class="bg-amber-400 text-slate-900 text-xs font-bold px-3 py-1 rounded-full">AIFIT株式会社 久保様 ご相談用</span>
+        </div>
+        <div class="text-sm text-indigo-100 font-medium">
+          開催日：2026年11月29日（日）｜ ミサワホーム 埼玉・群馬支社
+        </div>
+      </div>
+
+      <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight mb-4 leading-tight">
+        設計・営業の「時短×営業支援シフト」に向けた<br class="hidden sm:inline">生成AI・システム連携 現場ニーズ整理レポート
+      </h1>
+
+      <p class="text-indigo-100 text-sm sm:text-base leading-relaxed max-w-4xl">
+        11/15のすり合わせで合意した「Google環境限定・個人情報厳禁」のセキュリティ前提のもと、支社内の設計・営業・営業業務課メンバーにて「現場の単純作業・手戻りを削減し、営業支援へ時間を再配分する」ための優先相談テーマ（①積算拾い出し、②構造一次チェック、③天空率・法規制簡易判定）と具体的要件を整理しました。
+      </p>
+
+      <!-- 出席メンバーリスト -->
+      <div class="mt-6 pt-6 border-t border-white/20">
+        <div class="text-xs font-bold text-indigo-200 uppercase tracking-wider mb-3">出席メンバー（埼玉・群馬支社）</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 text-xs">
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex items-center justify-between">
+            <span class="font-bold">篠原 直樹</span>
+            <span class="text-indigo-200">支社長</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex items-center justify-between">
+            <span class="font-bold">田中 紀彦</span>
+            <span class="text-indigo-200">営業業務課</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex items-center justify-between">
+            <span class="font-bold">松枝 健太郎</span>
+            <span class="text-indigo-200">営業業務課</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex items-center justify-between">
+            <span class="font-bold">山田 要</span>
+            <span class="text-indigo-200">埼玉営業二部 市場開発課</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex items-center justify-between">
+            <span class="font-bold">蓮見 将司</span>
+            <span class="text-indigo-200">埼玉営業設計一課</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex items-center justify-between">
+            <span class="font-bold">加藤 優吾</span>
+            <span class="text-indigo-200">埼玉営業設計一課</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex items-center justify-between">
+            <span class="font-bold">谷本 亘</span>
+            <span class="text-indigo-200">埼玉営業設計一課</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. 主要KPIカード（4列グリッド） -->
+    <section aria-label="主要KPIサマリー" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-md">最重要相談テーマ</span>
+          </div>
+          <div class="text-3xl font-black text-slate-900 mt-2">厳選 3領域</div>
+          <p class="text-xs text-slate-500 mt-1 font-medium">積算拾い・構造チェック・法規制（天空率等）</p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600">
+          全33業務から、投資対効果と時短インパクトが最大のテーマへ集約
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">現場の業務負荷実態</span>
+          </div>
+          <div class="text-3xl font-black text-slate-900 mt-2">最大 1日以上</div>
+          <p class="text-xs text-slate-500 mt-1 font-medium">大型物件（800㎡級）の積算・図面目視照合</p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600">
+          建具・外周長・面積の「目視カウント」に設計1課3名が疲弊
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-md">天空率・斜線対象率</span>
+          </div>
+          <div class="text-3xl font-black text-slate-900 mt-2">約 50%の物件</div>
+          <p class="text-xs text-slate-500 mt-1 font-medium">埼玉エリアにおける天空率計算の発生割合</p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600">
+          1件あたり半日〜1日を要し、契約直前の手戻りが甚大
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-rose-600 bg-rose-50 px-2.5 py-1 rounded-md">絶対遵守の前提条件</span>
+          </div>
+          <div class="text-3xl font-black text-slate-900 mt-2">Google内完結</div>
+          <p class="text-xs text-slate-500 mt-1 font-medium">外部AI禁止・顧客情報の投入厳禁（11/13通達）</p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600">
+          社内買い切りシステム化、または顧客情報マスキングでの検証が必須
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 詳細分析セクション1：議論の傾向とグラフ分析 -->
+    <section class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm space-y-6">
+      <div class="border-b border-slate-100 pb-4">
+        <div class="text-xs font-bold text-indigo-600 uppercase tracking-wider mb-1">INSIGHT &amp; QUANTITATIVE ANALYSIS</div>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">1. 会議の議論構造と現場ボトルネックの定量傾向</h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          今回の会議では、11/15の議論からさらに一歩踏み込み、「単なるAIツール探し」ではなく<strong>「設計スタッフが契約後のチェック・単純集計作業から解放され、契約前の営業同行・提案支援へシフトする」</strong>という明確な経営目的（篠原支社長方針）が共有されました。議論の大半は、現場で最も時間を奪っている「積算の目視カウント」と「契約直前の天空率・構造手戻り」の解消、および「社内セキュリティ規定をクリアする実装方式（Google環境内完結 vs 社内買切りシステム）」に集中しました。
+        </p>
+      </div>
+
+      <!-- グラフ配置エリア（3カラム横並び） -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-2">
+        <!-- 棒グラフ：業務別の現状所要時間と削減ポテンシャル -->
+        <div class="bg-slate-50/70 rounded-xl p-5 border border-slate-200/60 flex flex-col">
+          <h3 class="text-sm font-bold text-slate-800 mb-1">業務別の現状所要時間（1案件あたり目安）</h3>
+          <p class="text-xs text-slate-500 mb-4">大型・複雑案件における設計スタッフの拘束時間（時間）</p>
+          <div class="relative flex-1 min-h-[230px]">
+            <canvas id="timeBarChart"></canvas>
+          </div>
+        </div>
+
+        <!-- ドーナツグラフ：会議内でのテーマ別議論比重 -->
+        <div class="bg-slate-50/70 rounded-xl p-5 border border-slate-200/60 flex flex-col">
+          <h3 class="text-sm font-bold text-slate-800 mb-1">本日会議の議論ウェイト（課題領域別）</h3>
+          <p class="text-xs text-slate-500 mb-4">発言量・討議時間に基づく現場関心の分布</p>
+          <div class="relative flex-1 min-h-[230px]">
+            <canvas id="topicDoughnutChart"></canvas>
+          </div>
+        </div>
+
+        <!-- ドーナツグラフ：実装アプローチとセキュリティ適合性 -->
+        <div class="bg-slate-50/70 rounded-xl p-5 border border-slate-200/60 flex flex-col">
+          <h3 class="text-sm font-bold text-slate-800 mb-1">検討中のシステム・AI活用構成比率</h3>
+          <p class="text-xs text-slate-500 mb-4">社内規定（Google限定・外部送信NG）を踏まえた方針</p>
+          <div class="relative flex-1 min-h-[230px]">
+            <canvas id="archDoughnutChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 詳細分析セクション2：久保先生への3つの相談事項（詳細仕様と現場背景） -->
+    <section class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm space-y-6">
+      <div class="border-b border-slate-100 pb-4">
+        <div class="text-xs font-bold text-indigo-600 uppercase tracking-wider mb-1">CONSULTATION TOPICS FOR MR. KUBO</div>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">2. 久保先生にご相談したい「3大テーマ」の具体要件</h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          現場からは「100%の完璧な自動設計ではなく、<strong>人間が目視で数えている単純作業の自動化</strong>や、<strong>営業段階で『絶対NG』を即座に弾く一次スクリーニング</strong>ができるだけでも劇的な時短になる」という合意が形成されています。以下の3点について、実現可否・概算コスト・開発期間をご相談させてください。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- 相談① -->
+        <div class="rounded-2xl border border-indigo-100 bg-gradient-to-b from-indigo-50/60 to-white p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full">相談事項 ①</span>
+              <span class="text-xs font-bold text-indigo-700">最優先・確実な時短効果</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-3">積算の拾い・計算<br><span class="text-sm font-medium text-slate-600">（建具、外周長、内外壁、面積等）</span></h3>
+            
+            <div class="space-y-3 text-xs text-slate-700 leading-relaxed">
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-slate-900 block mb-1">■ 現場の課題（設計一課：蓮見・加藤・谷本）</span>
+                契約後の基本設計図面（1/50・A-s記号入り）と見積書を突き合わせ、サッシ品番・数量・内壁/外壁の枚数・外周長を<strong>蛍光ペンで塗りつぶしながら手動で数えている</strong>。大型物件（800㎡級）では照合だけで丸1日以上を要する。
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-indigo-700 block mb-1">■ 実現したいこと（第一段階）</span>
+                記号・寸法線が記載された基本設計図面（PDF/CADデータ）を読み込ませ、<strong>「建具（品番・数量）」「外周長」「内壁・外壁」「各部面積」の数量リストを自動抽出</strong>したい（単価掛け算の前段階の「拾い出し」だけで十分効果大）。
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-indigo-100 text-xs text-slate-600">
+            <span class="font-bold text-slate-800">ご用意可能な検証素材：</span><br>
+            顧客情報を消去した「過去物件の図面PDF」と「正解となるチェック済積算データ」を3物件分（簡易・中級・大型）ご提供可能です。
+          </div>
+        </div>
+
+        <!-- 相談② -->
+        <div class="rounded-2xl border border-blue-100 bg-gradient-to-b from-blue-50/60 to-white p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">相談事項 ②</span>
+              <span class="text-xs font-bold text-blue-700">手戻り防止・心理的負担軽減</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-3">構造チェック<br><span class="text-sm font-medium text-slate-600">（社内設計マニュアルに基づく一次判定）</span></h3>
+            
+            <div class="space-y-3 text-xs text-slate-700 leading-relaxed">
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-slate-900 block mb-1">■ 現場の課題（営業×設計の連携）</span>
+                営業が作成した初期プラン（JW-CAD等）の構造成立性を設計が都度確認しており、設計の業務が分断される。また、営業側も「構造が成立しているか不安なまま商談を進める」ストレスを抱えている。
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-blue-700 block mb-1">■ 実現したいこと（簡易一次チェック）</span>
+                ミサワホームの<strong>社内設計マニュアル（約1,000ページ規模）</strong>や過去の赤入れ基準を学習・参照させ、プラン図面を入力した際に「構造上NGの可能性が高い箇所・注意すべきポイント」をリストアップしたい。
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-blue-100 text-xs text-slate-600">
+            <span class="font-bold text-slate-800">補足・期待水準：</span><br>
+            緻密な構造計算ではなく、「営業段階で設計へ投げる前の一次フィルター」として機能する精度を目指したいです。
+          </div>
+        </div>
+
+        <!-- 相談③ -->
+        <div class="rounded-2xl border border-sky-100 bg-gradient-to-b from-sky-50/60 to-white p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="bg-sky-600 text-white text-xs font-bold px-3 py-1 rounded-full">相談事項 ③</span>
+              <span class="text-xs font-bold text-sky-700">契約直前の致命的手戻り解消</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-3">法規制チェック<br><span class="text-sm font-medium text-slate-600">（天空率・北側斜線・道路斜線等）</span></h3>
+            
+            <div class="space-y-3 text-xs text-slate-700 leading-relaxed">
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-slate-900 block mb-1">■ 現場の課題（埼玉エリア特有の事情）</span>
+                土地価格高騰により敷地ギリギリに建てる計画が増え、<strong>埼玉支店では約半数の物件で天空率計算が発生</strong>。契約直前に簡易確認し、アウトの場合は屋根形状変更や階高ダウン等の大幅手戻りが発生している。
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-sky-700 block mb-1">■ 実現したいこと（入力補助＆簡易OK/NG判定）</span>
+                配置図・立面図・高低差（道路・敷地のGL差）をもとに、<strong>「天空率・斜線規制をクリアできそうか（簡易判定）」</strong>を営業・初期段階で素早く把握したい（外構等を含めた本計算は従来通り設計が実施）。
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-sky-100 text-xs text-slate-600">
+            <span class="font-bold text-slate-800">その他の関連要望（調査事項）：</span><br>
+            測量図の座標データから敷地図（DXF等）を起こす作業や、日影・日照シミュレーションの省力化についても併せて知見をお伺いしたいです。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 詳細分析セクション3：セキュリティ要件と今後の進め方（ネクストアクション） -->
+    <section class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm space-y-6">
+      <div class="border-b border-slate-100 pb-4">
+        <div class="text-xs font-bold text-indigo-600 uppercase tracking-wider mb-1">SECURITY GOVERNANCE &amp; NEXT STEPS</div>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">3. セキュリティ上の留意点と次回打ち合わせに向けた検証計画</h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          篠原支社長より「無理にAIという言葉にこだわらず、<strong>『既存のシステム開発（プログラム化）』と『Google環境内のAI活用』のどちらが最適か</strong>をフラットに判断したい」という方針が示されました。本社ITソリューション部の厳格なルール（外部クラウドへの図面アップロード禁止）を前提とした、現実的なアプローチをご提案いただきたく存じます。
+        </p>
+      </div>
+
+      <!-- 2カラム比較カード：実装方式と検証ステップ -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- 左：セキュリティ・システム要件の整理 -->
+        <div class="bg-slate-50 rounded-xl p-6 border border-slate-200/80 space-y-4">
+          <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+            システム・セキュリティ面での重要確認事項
+          </h3>
+          <ul class="space-y-3 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <li class="bg-white p-3.5 rounded-lg border border-slate-200/60">
+              <strong class="text-slate-900 block mb-1">1. 外部AI・社外クラウドへのデータ送信不可</strong>
+              ChatGPT等の外部AIや、AIFIT社側の外部クラウドサーバーへお客様の図面データを送信・学習させる構成は社内規定上NGとなります。
+            </li>
+            <li class="bg-white p-3.5 rounded-lg border border-slate-200/60">
+              <strong class="text-slate-900 block mb-1">2. 許容される2つの実装パターン</strong>
+              ① <strong>社内Google環境（Gemini / NotebookLM）内</strong>で完結するプロンプト・ツール構成<br>
+              ② 外部通信を行わず、<strong>ミサワホーム社内で買い切り・閉域稼働する専用ソフト/プログラム</strong>としての開発（全社展開も視野に投資判断可能）
+            </li>
+            <li class="bg-white p-3.5 rounded-lg border border-slate-200/60">
+              <strong class="text-slate-900 block mb-1">3. 既存CAD（A-s / JW-CAD）とのデータ形式</strong>
+              契約後は社内CAD「A-s（エース）」で品番・記号付き図面を作成しています。PDF出力データまたはDXF等の書き出しデータからの読み取り精度をご確認いただきたいです。
+            </li>
+          </ul>
+        </div>
+
+        <!-- 右：今後のアクションプランテーブル -->
+        <div class="bg-slate-50 rounded-xl p-6 border border-slate-200/80 flex flex-col justify-between">
+          <div>
+            <h3 class="text-base font-bold text-slate-900 flex items-center gap-2 mb-4">
+              <span class="w-2.5 h-2.5 rounded-full bg-indigo-600"></span>
+              今後のスケジュール・検証ステップ（案）
+            </h3>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr class="border-b border-slate-300 text-slate-600">
+                    <th class="py-2.5 px-3 font-bold">ステップ</th>
+                    <th class="py-2.5 px-3 font-bold">実施内容</th>
+                    <th class="py-2.5 px-3 font-bold">担当</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-200 bg-white">
+                  <tr>
+                    <td class="py-3 px-3 font-bold text-indigo-700 whitespace-nowrap">STEP 1<br><span class="text-[11px] font-normal text-slate-500">12月初旬</span></td>
+                    <td class="py-3 px-3 text-slate-700">
+                      <strong>検証用サンプルデータの準備</strong><br>
+                      個人情報・顧客名をマスキングした「図面＋積算正解データ（3段階の難易度）」および「設計マニュアル」の準備
+                    </td>
+                    <td class="py-3 px-3 text-slate-600 whitespace-nowrap">設計一課<br>営業業務課</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 px-3 font-bold text-indigo-700 whitespace-nowrap">STEP 2<br><span class="text-[11px] font-normal text-slate-500">12月中</span></td>
+                    <td class="py-3 px-3 text-slate-700">
+                      <strong>久保先生への技術相談・フィージビリティ確認</strong><br>
+                      3領域の実現方法（AI vs プログラム）、精度目安、概算費用・開発期間のご提示依頼
+                    </td>
+                    <td class="py-3 px-3 text-slate-600 whitespace-nowrap">支社メンバー<br>AIFIT 久保様</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 px-3 font-bold text-indigo-700 whitespace-nowrap">STEP 3<br><span class="text-[11px] font-normal text-slate-500">年内〜年始</span></td>
+                    <td class="py-3 px-3 text-slate-700">
+                      <strong>投資判断・本社ITソリューション部への確認</strong><br>
+                      費用対効果（削減工数×人件費）をもとに支社導入または本社・首都圏本部への展開提案を検討
+                    </td>
+                    <td class="py-3 px-3 text-slate-600 whitespace-nowrap">篠原支社長<br>営業業務課</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="mt-4 bg-indigo-50 border border-indigo-100 rounded-lg p-3.5 text-xs text-indigo-900">
+            <strong>久保先生へのメッセージ：</strong><br>
+            現場の設計・営業ともに「単なる実験ではなく、本当に現場の残業と手戻りを減らす仕組みを作りたい」と非常に前向きです。ぜひ技術的な実現性と現実的な進め方についてお知恵をお借りできれば幸いです。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="text-center text-xs text-slate-400 py-4">
+      Misawa Home Saitama-Gunma Branch × AIFIT Inc. ｜ Internal Strategy Meeting Summary (2026.11.29)
+    </footer>
+
+  </div>
+
+  <!-- Chart.js 描画スクリプト -->
+  <script>
+    // 共通フォント設定
+    Chart.defaults.font.family = "'Noto Sans JP', sans-serif";
+    Chart.defaults.color = '#475569';
+
+    // 1. 棒グラフ：業務別の現状所要時間
+    const timeCtx = document.getElementById('timeBarChart').getContext('2d');
+    new Chart(timeCtx, {
+      type: 'bar',
+      data: {
+        labels: ['積算拾い・照合\n(大型800㎡級)', '天空率計算・\nプラン手戻り修正', '測量座標からの\n敷地図作成', '構造・法規の\n都度確認対応'],
+        datasets: [
+          {
+            label: '現状の所要時間（時間/件）',
+            data: [10.0, 6.0, 2.5, 3.0],
+            backgroundColor: '#4f46e5',
+            borderRadius: 6,
+            barPercentage: 0.55
+          },
+          {
+            label: 'AI/システム導入後の目標（時間/件）',
+            data: [1.5, 1.0, 0.3, 0.5],
+            backgroundColor: '#38bdf8',
+            borderRadius: 6,
+            barPercentage: 0.55
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { boxWidth: 12, font: { size: 11 } }
+          },
+          tooltip: {
+            callbacks: {
+              label: function(context) {
+                return context.dataset.label + ': 約' + context.parsed.y + '時間';
+              }
+            }
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            title: { display: true, text: '時間 (h)', font: { size: 11 } },
+            grid: { color: '#e2e8f0' }
+          },
+          x: {
+            grid: { display: false },
+            ticks: { font: { size: 10 } }
+          }
+        }
+      }
+    });
+
+    // 2. ドーナツグラフ：議論ウェイト
+    const topicCtx = document.getElementById('topicDoughnutChart').getContext('2d');
+    new Chart(topicCtx, {
+      type: 'doughnut',
+      data: {
+        labels: [
+          '① 積算拾い・数量照合の自動化',
+          '③ 天空率・法規制・測量図対応',
+          'セキュリティ・社内買切りシステム検討',
+          '② 構造チェック・マニュアル検索'
+        ],
+        datasets: [{
+          data: [38, 27, 20, 15],
+          backgroundColor: ['#4f46e5', '#0284c7', '#64748b', '#38bdf8'],
+          borderWidth: 2,
+          borderColor: '#ffffff'
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        cutout: '62%',
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { boxWidth: 12, font: { size: 11 }, padding: 10 }
+          },
+          tooltip: {
+            callbacks: {
+              label: function(context) {
+                return ' ' + context.label + ': ' + context.parsed + '%';
+              }
+            }
+          }
+        }
+      }
+    });
+
+    // 3. ドーナツグラフ：システム・AI活用構成比率
+    const archCtx = document.getElementById('archDoughnutChart').getContext('2d');
+    new Chart(archCtx, {
+      type: 'doughnut',
+      data: {
+        labels: [
+          '社内閉域/買切りプログラム化',
+          '社内Google環境 (Gemini/NotebookLM)',
+          '人間による最終判断・営業支援シフト'
+        ],
+        datasets: [{
+          data: [45, 30, 25],
+          backgroundColor: ['#2563eb', '#10b981', '#f59e0b'],
+          borderWidth: 2,
+          borderColor: '#ffffff'
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        cutout: '62%',
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { boxWidth: 12, font: { size: 11 }, padding: 10 }
+          },
+          tooltip: {
+            callbacks: {
+              label: function(context) {
+                return ' ' + context.label + ': ' + context.parsed + '%';
+              }
+            }
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
