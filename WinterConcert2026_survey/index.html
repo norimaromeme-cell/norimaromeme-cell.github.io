@@ -94,4 +94,928 @@
     </div>
   </header>
 
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-12
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-12">
+
+    <!-- 2. ヒーローセクション -->
+    <section class="relative overflow-hidden rounded-2xl border border-slate-700/80 bg-gradient-to-br from-[#162033] via-[#1A263C] to-[#1E293B] p-6 sm:p-10 shadow-2xl">
+      <div class="pointer-events-none absolute -right-20 -top-20 w-96 h-96 rounded-full border border-amber-500/10 flex items-center justify-center">
+        <div class="w-72 h-72 rounded-full border border-amber-500/15 flex items-center justify-center">
+          <div class="w-48 h-48 rounded-full border border-amber-500/20 flex items-center justify-center">
+            <div class="w-24 h-24 rounded-full border border-amber-500/25 bg-amber-500/5 flex items-center justify-center">
+              <div class="w-4 h-4 rounded-full bg-amber-500/30"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div class="max-w-3xl space-y-4">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/40 text-amber-400 text-xs font-bold tracking-wide">
+            <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
+            ウインターコンサート2026 振り返り資料
+          </div>
+          <h2 class="text-2xl sm:text-3xl lg:text-4xl font-black text-slate-50 tracking-tight leading-snug">
+            団員向けアンケート集計・振り返りダッシュボード
+          </h2>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            2026年12月6日（日）吾妻まちづくりセンターにて開催された演奏会の来場者アンケート集計（全134枚）および分析レポートです。スマホ・PCから素早く確認できます。
+          </p>
+        </div>
+
+        <div class="shrink-0">
+          <a href="#sec1" class="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-slate-950 font-bold text-sm sm:text-base shadow-lg shadow-amber-500/25 transition-all hover:-translate-y-0.5">
+            <span>📊 集計グラフを見る</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KPIサマリーカード -->
+    <section id="kpi" class="scroll-mt-24 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
+      <div class="dashboard-card border-t-4 border-t-amber-500 p-5 sm:p-6">
+        <div class="flex items-center justify-between text-xs font-bold text-slate-400 mb-2">
+          <span>アンケート回収数</span>
+          <span class="px-2 py-0.5 rounded bg-amber-500/10 text-amber-400">全数集計済</span>
+        </div>
+        <div class="flex items-baseline gap-1.5 my-1">
+          <span class="text-3xl sm:text-4xl font-black text-slate-50">134</span>
+          <span class="text-base font-bold text-amber-400">枚</span>
+        </div>
+        <p class="text-xs text-slate-400 mt-2">貴重なご意見を多数回収</p>
+      </div>
+
+      <div class="dashboard-card border-t-4 border-t-sky-400 p-5 sm:p-6">
+        <div class="flex items-center justify-between text-xs font-bold text-slate-400 mb-2">
+          <span>公演開催日・会場</span>
+          <span class="px-2 py-0.5 rounded bg-sky-400/10 text-sky-400">地域密着公演</span>
+        </div>
+        <div class="flex items-baseline gap-1.5 my-1">
+          <span class="text-3xl sm:text-4xl font-black text-slate-50">12/06</span>
+          <span class="text-base font-bold text-sky-400">(日)</span>
+        </div>
+        <p class="text-xs text-slate-400 mt-2">吾妻まちづくりセンター</p>
+      </div>
+
+      <div class="dashboard-card border-t-4 border-t-emerald-500 p-5 sm:p-6">
+        <div class="flex items-center justify-between text-xs font-bold text-slate-400 mb-2">
+          <span>リピーター率（2回以上）</span>
+          <span class="px-2 py-0.5 rounded bg-emerald-500/10 text-emerald-400">有効回答比</span>
+        </div>
+        <div class="flex items-baseline gap-1.5 my-1">
+          <span class="text-sm font-bold text-slate-300">約</span>
+          <span class="text-3xl sm:text-4xl font-black text-slate-50">77</span>
+          <span class="text-base font-bold text-emerald-400">%</span>
+        </div>
+        <p class="text-xs text-slate-400 mt-2">10回以上が最多の44名（97/126名）</p>
+      </div>
+
+      <div class="dashboard-card border-t-4 border-t-purple-500 p-5 sm:p-6">
+        <div class="flex items-center justify-between text-xs font-bold text-slate-400 mb-2">
+          <span>次回定演ターゲット</span>
+          <span class="px-2 py-0.5 rounded bg-purple-500/10 text-purple-400">第32回定演</span>
+        </div>
+        <div class="flex items-baseline gap-1.5 my-1">
+          <span class="text-3xl sm:text-4xl font-black text-slate-50">1,000</span>
+          <span class="text-base font-bold text-purple-400">人規模</span>
+        </div>
+        <p class="text-xs text-slate-400 mt-2">2027/5/9 所沢ミューズ アークホール</p>
+      </div>
+    </section>
+
+    <!-- [1] 公演総括 ＆ 集客・客層分析 -->
+    <section id="sec1" class="scroll-mt-24 space-y-6">
+      <div class="flex items-center gap-3">
+        <span class="px-3 py-1 rounded-lg bg-amber-500 text-slate-950 font-black text-sm tracking-wider shadow-md shadow-amber-500/20">[1]</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-50">公演総括 ＆ 集客・客層分析（設問①・②・⑥）</h2>
+      </div>
+
+      <!-- 総括ハイライトカード -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="dashboard-card p-5 border-l-4 border-l-amber-500">
+          <div class="text-xs font-bold text-amber-400 mb-1">POINT 01｜地域に愛される満員御礼</div>
+          <h3 class="text-base font-bold text-slate-50 mb-2">温かい熱気と笑顔に包まれた会場</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            地域密着型の吾妻まちづくりセンターにて、満員の温かい拍手の中で開催。長年の常連ファンから家族連れまで幅広い層が来場しました。
+          </p>
+        </div>
+        <div class="dashboard-card p-5 border-l-4 border-l-sky-400">
+          <div class="text-xs font-bold text-sky-400 mb-1">POINT 02｜3部構成の企画力が大好評</div>
+          <h3 class="text-base font-bold text-slate-50 mb-2">変化に富んだステージ構成</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            吹奏楽・アンサンブル・クリスマス企画の3部構成が好評。「楽器ごとの個性がよく分かる」「季節感があって楽しい」と高い満足度を獲得しました。
+          </p>
+        </div>
+        <div class="dashboard-card p-5 border-l-4 border-l-purple-500">
+          <div class="text-xs font-bold text-purple-400 mb-1">POINT 03｜2027年5月ミューズへの布石</div>
+          <h3 class="text-base font-bold text-slate-50 mb-2">1,000人規模満席に向けた明確な指針</h3>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            次回「第32回定期演奏会（所沢ミューズ アークホール）」に向け、従来の紙広報の強みに加えたデジタル集客・大ホール演出の方向性が明確になりました。
+          </p>
+        </div>
+      </div>
+
+      <!-- グラフエリア：設問① & 設問② -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- 設問① 認知経路 -->
+        <div class="dashboard-card p-4 sm:p-6 lg:col-span-7 flex flex-col">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div>
+              <span class="text-xs font-bold text-amber-400">設問①（複数回答・有効回答ベース）</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-50">この演奏会を何でお知りになりましたか？</h3>
+            </div>
+            <span class="text-xs text-slate-400 bg-slate-800 px-2.5 py-1 rounded-md border border-slate-700">総回収 134枚</span>
+          </div>
+          <div class="relative flex-1 min-h-[380px] sm:min-h-[340px]">
+            <canvas id="chartQ1"></canvas>
+          </div>
+        </div>
+
+        <!-- 設問② 来場回数 -->
+        <div class="dashboard-card p-4 sm:p-6 lg:col-span-5 flex flex-col">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div>
+              <span class="text-xs font-bold text-emerald-400">設問②（単一回答）</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-50">当団の演奏会は何回目ですか？</h3>
+            </div>
+            <span class="text-xs text-slate-400 bg-slate-800 px-2.5 py-1 rounded-md border border-slate-700">計 134名</span>
+          </div>
+          <div class="relative flex-1 min-h-[300px] flex items-center justify-center">
+            <canvas id="chartQ2"></canvas>
+          </div>
+          <div class="mt-3 pt-3 border-t border-slate-700/70 flex justify-between text-xs text-slate-400">
+            <span>リピーター（2回以上）：<strong class="text-emerald-400">97名</strong></span>
+            <span>初来場：<strong class="text-sky-400">29名</strong> / 無回答：8名</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 設問⑥ 年代分布 & 広報インサイト解説 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <div class="dashboard-card p-4 sm:p-6 lg:col-span-6 flex flex-col">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+            <div>
+              <span class="text-xs font-bold text-sky-400">設問⑥（自由記載 58名分の内訳・参考値）</span>
+              <h3 class="text-base sm:text-lg font-bold text-slate-50">回答者の年齢層分布</h3>
+            </div>
+            <span class="text-xs text-amber-400 bg-amber-500/10 border border-amber-500/30 px-2.5 py-1 rounded-md">最高齢 95歳</span>
+          </div>
+          <div class="relative flex-1 min-h-[260px]">
+            <canvas id="chartQ6"></canvas>
+          </div>
+          <p class="text-xs text-slate-400 mt-3">
+            ※70代〜80代（47名・約81%）を中心に地域シニア層の熱い支持を受けつつ、親子連れ・10代（最年少10歳）まで幅広い世代が来場。
+          </p>
+        </div>
+
+        <div class="dashboard-card p-4 sm:p-6 lg:col-span-6 flex flex-col justify-between space-y-4">
+          <div>
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold text-amber-400 mb-1">
+              <span>📣 広報・集客インサイト分析</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-50 mb-3">紙媒体の強みと、次回ミューズに向けたWEB・SNS強化策</h3>
+
+            <div class="space-y-3 text-xs sm:text-sm text-slate-300">
+              <div class="p-3.5 rounded-lg bg-slate-900/70 border border-slate-700/80">
+                <p class="font-bold text-amber-400 mb-1">1. 紙媒体と地域広報の圧倒的リーチ</p>
+                <p class="leading-relaxed">
+                  「ハガキ（42件）」「所沢市広報（34件）」「ポスター（23件）」がTOP3を独占。地域のシニア層・常連ファンには物理的な案内が極めて有効に機能しています。
+                </p>
+              </div>
+              <div class="p-3.5 rounded-lg bg-slate-900/70 border border-slate-700/80">
+                <p class="font-bold text-sky-400 mb-1">2. リピーターと新規客で異なる流入経路</p>
+                <p class="leading-relaxed">
+                  3回以上のリピーターには「ハガキ・メール」が確実に届き再来場に直結。一方、初来場（29名）は「ポスター」「市広報」「団員・知人紹介」がきっかけとなっています。
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-xl bg-gradient-to-r from-amber-500/15 to-purple-500/15 border border-amber-500/30">
+            <p class="text-xs font-bold text-amber-400 mb-2">🎯 次回ミューズ（1,000人規模満席）に向けた3大強化策</p>
+            <ul class="space-y-1.5 text-xs text-slate-200">
+              <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">①</span><span><strong>デジタル接点の拡大：</strong>Instagram・HP発信強化とQRコード経由のメール会員登録促進</span></li>
+              <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">②</span><span><strong>口コミ・紹介の仕組み化：</strong>既存ファンによるペア招待・友人紹介キャンペーンの導入</span></li>
+              <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">③</span><span><strong>広域広報の展開：</strong>所沢市全域・近隣市町へのポスター掲示拡大と吹奏楽メディア掲載</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- [2] プログラム別・人気曲ランキング -->
+    <section id="sec2" class="scroll-mt-24 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="px-3 py-1 rounded-lg bg-amber-500 text-slate-950 font-black text-sm tracking-wider shadow-md shadow-amber-500/20">[2]</span>
+          <h2 class="text-xl sm:text-2xl font-bold text-slate-50">プログラム別・人気曲ランキング（設問③・複数回答）</h2>
+        </div>
+
+        <div class="inline-flex p-1 rounded-xl bg-slate-900 border border-slate-700 self-start">
+          <button onclick="filterPart('all')" id="tab-all" class="part-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-500 text-slate-950 transition-all">すべて表示</button>
+          <button onclick="filterPart('p1')" id="tab-p1" class="part-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-all">第1部</button>
+          <button onclick="filterPart('p2')" id="tab-p2" class="part-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-all">第2部</button>
+          <button onclick="filterPart('p3')" id="tab-p3" class="part-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-all">第3部</button>
+        </div>
+      </div>
+
+      <div id="parts-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- 第1部 -->
+        <div id="card-p1" class="dashboard-card p-4 sm:p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-amber-500/15 text-amber-400 text-xs font-bold border border-amber-500/30">♪ 第1部 吹奏楽ステージ</span>
+              <span class="text-xs text-slate-400">全5曲</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-gradient-to-r from-amber-500/20 to-slate-800/80 border border-amber-500/40 mb-4">
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-xs font-black text-amber-400">👑 第1部 1位（全体トップ）</span>
+                <span class="text-sm font-black text-amber-400">64 票</span>
+              </div>
+              <p class="text-sm font-bold text-slate-50">ジャパニーズ・グラフィティXVII 〜美空ひばりメドレー〜</p>
+              <p class="text-xs text-slate-300 mt-1">圧倒的な知名度と懐かしさでシニア層を中心に最多得票を獲得。</p>
+            </div>
+            <div class="h-64">
+              <canvas id="chartPart1"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- 第2部 -->
+        <div id="card-p2" class="dashboard-card p-4 sm:p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-sky-400/15 text-sky-400 text-xs font-bold border border-sky-400/30">♪ 第2部 アンサンブルステージ</span>
+              <span class="text-xs text-slate-400">全6編成</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-gradient-to-r from-amber-500/20 to-slate-800/80 border border-amber-500/40 mb-4">
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-xs font-black text-amber-400">👑 第2部 1位（僅差のトップ）</span>
+                <span class="text-sm font-black text-amber-400">53 票</span>
+              </div>
+              <p class="text-sm font-bold text-slate-50">サックスアンサンブル</p>
+              <p class="text-xs text-slate-300 mt-1">フルート(52票)・管打楽器(50票)と僅差の接戦！各楽器の魅力が伝わり好評。</p>
+            </div>
+            <div class="h-64">
+              <canvas id="chartPart2"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- 第3部 -->
+        <div id="card-p3" class="dashboard-card p-4 sm:p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-400 text-xs font-bold border border-emerald-500/30">♪ 第3部 クリスマスステージ</span>
+              <span class="text-xs text-slate-400">全5曲＋EC</span>
+            </div>
+            <div class="p-3.5 rounded-xl bg-gradient-to-r from-amber-500/20 to-slate-800/80 border border-amber-500/40 mb-4">
+              <div class="flex items-center justify-between mb-1">
+                <span class="text-xs font-black text-amber-400">👑 第3部 1位</span>
+                <span class="text-sm font-black text-amber-400">52 票</span>
+              </div>
+              <p class="text-sm font-bold text-slate-50">クリスマスッシーモ！</p>
+              <p class="text-xs text-slate-300 mt-1">華やかなメドレーが12月の季節感を盛り上げ、ファミリー層からも絶賛。</p>
+            </div>
+            <div class="h-64">
+              <canvas id="chartPart3"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- アンコール補足バナー -->
+      <div class="dashboard-card p-4 sm:px-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 bg-slate-800/80 border-amber-500/30">
+        <div class="flex items-center gap-3">
+          <span class="px-2.5 py-1 rounded bg-amber-500/20 text-amber-400 text-xs font-bold shrink-0">ENCORE</span>
+          <p class="text-xs sm:text-sm text-slate-200">
+            欄外自由記入にて、アンコール曲<strong>「銀河鉄道999」「戦場のメリークリスマス」</strong>への絶賛コメントも多数寄せられました！
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- [3] リクエスト曲の傾向 ＆ 次回選曲アイデア -->
+    <section id="sec3" class="scroll-mt-24 space-y-6">
+      <div class="flex items-center gap-3">
+        <span class="px-3 py-1 rounded-lg bg-amber-500 text-slate-950 font-black text-sm tracking-wider shadow-md shadow-amber-500/20">[3]</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-50">リクエスト曲の傾向 ＆ 次回選曲アイデア（設問④）</h2>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="dashboard-card p-5 sm:p-6 flex flex-col space-y-4 border-t-4 border-t-amber-500">
+          <div>
+            <span class="text-xs font-bold text-amber-400">CATEGORY 01</span>
+            <h3 class="text-lg font-bold text-slate-50">ポップス・昭和歌謡・映画音楽</h3>
+          </div>
+          <div class="space-y-3 text-xs">
+            <div>
+              <p class="text-slate-400 font-bold mb-1.5">🎬 昭和の外国映画音楽</p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">タイタニック</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">男と女</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">ウエストサイド物語</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">ニュー・シネマ・パラダイス</span>
+              </div>
+            </div>
+            <div>
+              <p class="text-slate-400 font-bold mb-1.5">🎤 昭和歌謡・レジェンド</p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">キャンディーズ</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">中島みゆき</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">ユーミン</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">山下達郎</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">徳永英明</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">江利チエミ</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">美空ひばり「人生一路」</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">マイケル・ジャクソン</span>
+              </div>
+            </div>
+            <div>
+              <p class="text-slate-400 font-bold mb-1.5">🕺 J-POP・ダンス・定番ポップス</p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">情熱大陸</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">マツケンサンバ</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">70〜80年代メドレー</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">Mrs. GREEN APPLE</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">M!LK</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">なにわ男子</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">SixTONES</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">ILLIT</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">VIVANTのテーマ</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">ルパン三世のテーマ</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">シング・シング・シング</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">オーメンズ・オブ・ラブ</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dashboard-card p-5 sm:p-6 flex flex-col space-y-4 border-t-4 border-t-sky-400">
+          <div>
+            <span class="text-xs font-bold text-sky-400">CATEGORY 02</span>
+            <h3 class="text-lg font-bold text-slate-50">アニメ・キッズ・ファミリー</h3>
+          </div>
+          <p class="text-xs text-slate-300 leading-relaxed">
+            親子連れや孫世代と一緒に来場されるお客様から、世代を超えて親しまれる名作テーマ曲へのリクエストが多数寄せられました。
+          </p>
+          <div class="flex flex-wrap gap-2 text-xs">
+            <span class="px-3 py-1.5 rounded-lg bg-sky-400/10 border border-sky-400/30 text-sky-300 font-medium">ジブリ作品メドレー</span>
+            <span class="px-3 py-1.5 rounded-lg bg-sky-400/10 border border-sky-400/30 text-sky-300 font-medium">ディズニー作品（輝く未来 等）</span>
+            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">ハリー・ポッター</span>
+            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">アンパンマン</span>
+            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">ドラゴンクエスト序曲</span>
+            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">銀河鉄道999</span>
+            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">ジョジョ5部 処刑用BGM</span>
+            <span class="px-3 py-1.5 rounded-lg bg-slate-900 border border-slate-700 text-slate-200">にじ</span>
+          </div>
+        </div>
+
+        <div class="dashboard-card p-5 sm:p-6 flex flex-col space-y-4 border-t-4 border-t-emerald-500">
+          <div>
+            <span class="text-xs font-bold text-emerald-400">CATEGORY 03</span>
+            <h3 class="text-lg font-bold text-slate-50">クラシック・吹奏楽・伝統音楽</h3>
+          </div>
+          <div class="space-y-3 text-xs">
+            <div>
+              <p class="text-slate-400 font-bold mb-1.5">🎻 クラシック・行進曲</p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">ベートーヴェン（交響曲第5番等）</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">チャイコフスキー</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">ショパン</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">ジュピター</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">ラデツキー行進曲</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">クワイ河マーチ</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">大脱走のマーチ</span>
+              </div>
+            </div>
+            <div>
+              <p class="text-slate-400 font-bold mb-1.5">🎺 吹奏楽オリジナル・伝統・季節曲</p>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/30 text-emerald-300">アルヴァマー序曲</span>
+                <span class="px-2.5 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/30 text-emerald-300">エル・クンバンチェロ</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">ペルセウス</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">てぃーだ</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">日本の伝統音楽</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">早春賦</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">雪の降る街を</span>
+                <span class="px-2.5 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">ホワイト・クリスマス</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="dashboard-card p-6 bg-gradient-to-r from-[#162033] via-[#1E293B] to-[#162033] border-amber-500/40">
+        <div class="flex flex-col md:flex-row md:items-center gap-4 justify-between">
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-2 text-xs font-bold text-amber-400">
+              <span>🎼 次回「第32回定期演奏会（2027/5/9 所沢ミューズ アークホール）」選曲提案</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-bold text-slate-50">
+              大ホールの響きを活かす「王道クラシック・吹奏楽名曲」× 3世代が笑顔になる「昭和歌謡・映画音楽・ファミリー企画」
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+              第1部はミューズの豊かな残響を活かした吹奏楽オリジナル（アルヴァマー序曲等）やクラシック・マーチで実力を示し、第2部以降はリクエスト上位の「昭和歌謡・映画音楽メドレー」や「ジブリ・ディズニー」を組み合わせることで、1,000人規模の幅広い客層すべてが満足するプログラム構成が実現できます。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- [4] 団員・スタッフへの温かい応援メッセージ集 -->
+    <section id="sec4" class="scroll-mt-24 space-y-6">
+      <div class="flex items-center gap-3">
+        <span class="px-3 py-1 rounded-lg bg-amber-500 text-slate-950 font-black text-sm tracking-wider shadow-md shadow-amber-500/20">[4]</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-50">団員・スタッフへの温かい応援メッセージ集（設問⑤より抜粋10選）</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="dashboard-card p-5 flex gap-3.5 items-start">
+          <span class="text-2xl font-serif text-amber-500 leading-none select-none">“</span>
+          <p class="text-sm text-slate-200 leading-relaxed">すばらしい演奏でお待ちしております、心から！</p>
+        </div>
+        <div class="dashboard-card p-5 flex gap-3.5 items-start">
+          <span class="text-2xl font-serif text-amber-500 leading-none select-none">“</span>
+          <p class="text-sm text-slate-200 leading-relaxed">毎回楽しみにしております。今日も一日ありがとうございました。</p>
+        </div>
+        <div class="dashboard-card p-5 flex gap-3.5 items-start">
+          <span class="text-2xl font-serif text-amber-500 leading-none select-none">“</span>
+          <p class="text-sm text-slate-200 leading-relaxed">すばらしい演奏でした。元気を貰いました。来年も楽しみにしています。</p>
+        </div>
+        <div class="dashboard-card p-5 flex gap-3.5 items-start">
+          <span class="text-2xl font-serif text-amber-500 leading-none select-none">“</span>
+          <p class="text-sm text-slate-200 leading-relaxed">1部、2部、3部と変化をつけてあったので楽しめました。特にアンサンブルパートはそれぞれの楽器の個性・特徴が分かって面白かった。</p>
+        </div>
+        <div class="dashboard-card p-5 flex gap-3.5 items-start">
+          <span class="text-2xl font-serif text-amber-500 leading-none select-none">“</span>
+          <p class="text-sm text-slate-200 leading-relaxed">どの演目もよかったです。この時期Xmasの曲いいですね！</p>
+        </div>
+        <div class="dashboard-card p-5 flex gap-3.5 items-start">
+          <span class="text-2xl font-serif text-amber-500 leading-none select-none">“</span>
+          <p class="text-sm text-slate-200 leading-relaxed">子供と一緒に楽しめました！特にクリスマスソングは嬉しそうにしていました。</p>
+        </div>
+        <div class="dashboard-card p-5 flex gap-3.5 items-start">
+          <span class="text-2xl font-serif text-amber-500 leading-none select-none">“</span>
+          <p class="text-sm text-slate-200 leading-relaxed">指揮者の方の雰囲気がやさしそうで、団の楽しそうな演奏が伝わってきます。アンコール曲も最高でした。</p>
+        </div>
+        <div class="dashboard-card p-5 flex gap-3.5 items-start">
+          <span class="text-2xl font-serif text-amber-500 leading-none select-none">“</span>
+          <p class="text-sm text-slate-200 leading-relaxed">パート別の演奏すごくよかったです。次回も必ず来ます！！</p>
+        </div>
+        <div class="dashboard-card p-5 flex gap-3.5 items-start">
+          <span class="text-2xl font-serif text-amber-500 leading-none select-none">“</span>
+          <p class="text-sm text-slate-200 leading-relaxed">お一人お一人、多忙な中練習を重ねられてきたことを思い、胸が熱くなりました！感動をありがとうございました！</p>
+        </div>
+        <div class="dashboard-card p-5 flex gap-3.5 items-start border-amber-500/40 bg-amber-500/5">
+          <span class="text-2xl font-serif text-amber-500 leading-none select-none">“</span>
+          <p class="text-sm text-slate-100 font-medium leading-relaxed">吹奏楽コンクールの受賞おめでとうございます。レベルは素晴らしいレベルです！！今後も、出来たら所沢ミューズ（大ホール）にて演奏をお願いします（1000人は集客できます！）</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- [5] 次回に向けた改善・検討ポイント -->
+    <section id="sec5" class="scroll-mt-24 space-y-6">
+      <div class="flex items-center gap-3">
+        <span class="px-3 py-1 rounded-lg bg-amber-500 text-slate-950 font-black text-sm tracking-wider shadow-md shadow-amber-500/20">[5]</span>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-50">次回（2027年5月 ミューズ大ホール）に向けた改善・検討ポイント（設問⑤より）</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="dashboard-card p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-md bg-amber-500/15 text-amber-400 text-xs font-bold border border-amber-500/30">ACTION 01｜ステージ・動線</span>
+          </div>
+          <h3 class="text-base font-bold text-slate-50">舞台セッティングとホール音響の最適化</h3>
+          <div class="p-3 rounded-lg bg-slate-900/80 border border-slate-700/80 text-xs text-slate-400">
+            <span class="font-bold text-slate-300">寄せられたお声：</span>「舞台が狭くて大変そう」「指揮者の後ろがギリギリで心配」「客席に団員が座る際の案内改善」
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            次回<strong>所沢ミューズ アークホール</strong>では大ホールの広さを活かし、指揮台周りの安全確保とゆとりある雛壇配置、ならびに待機団員の客席動線・誘導オペレーションを事前に整備します。
+          </p>
+        </div>
+
+        <div class="dashboard-card p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-md bg-sky-400/15 text-sky-400 text-xs font-bold border border-sky-400/30">ACTION 02｜広報・アクセス</span>
+          </div>
+          <h3 class="text-base font-bold text-slate-50">アクセス案内の工夫とデジタル案内推進</h3>
+          <div class="p-3 rounded-lg bg-slate-900/80 border border-slate-700/80 text-xs text-slate-400">
+            <span class="font-bold text-slate-300">寄せられたお声：</span>「会場が駅から遠すぎる」
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            次回ミューズ（航空公園駅徒歩圏）は公共交通アクセスが大幅に向上します。紙ハガキでの丁寧な地図表記に加え、<strong>QRコード・WEBでの電子案内や当日のアクセス詳細</strong>を強化します。
+          </p>
+        </div>
+
+        <div class="dashboard-card p-6 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-400 text-xs font-bold border border-emerald-500/30">ACTION 03｜演奏・ステージ演出</span>
+          </div>
+          <h3 class="text-base font-bold text-slate-50">音量バランス調整と幕間・パンフ演出</h3>
+          <div class="p-3 rounded-lg bg-slate-900/80 border border-slate-700/80 text-xs text-slate-400">
+            <span class="font-bold text-slate-300">寄せられたお声：</span>「一部楽器の音が消えてしまい残念」「休憩時間に楽団・メンバー紹介をしては」「もっと笑顔で演奏するとさらに良い」
+          </div>
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            ホールリハでの客席側バランスチェック徹底に加え、<strong>パンフレットや幕間アナウンスでのパート・メンバー紹介</strong>、そして客席に安心感と楽しさを届ける表情づくりを全団員で意識します。
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-800 bg-[#080D19] mt-16 py-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+      <div class="flex items-center gap-2">
+        <span class="w-6 h-6 rounded-md bg-amber-500 text-slate-950 font-black flex items-center justify-center text-xs">♪</span>
+        <span class="font-bold text-slate-200">所沢北吹奏楽団</span>
+        <span>｜ウインターコンサート2026 団員向け振り返り資料</span>
+      </div>
+      <div>
+        Next Stage: 第32回定期演奏会（2027年5月9日 所沢市民文化センター ミューズ アークホール）
+      </div>
+    </div>
+  </footer>
+
+  <!-- Chart.js 初期化スクリプト（スマホ切れないレスポンシブ折り返し対応） -->
+  <script>
+    Chart.register(ChartDataLabels);
+
+    Chart.defaults.color = '#CBD5E1';
+    Chart.defaults.font.family = '"Noto Sans JP", sans-serif';
+
+    const commonGridColor = 'rgba(148, 163, 184, 0.12)';
+    const isMobile = window.innerWidth < 640;
+
+    // 1. 設問①：認知経路（スマホは長い項目を2行配列にして見切れ防止）
+    const ctxQ1 = document.getElementById('chartQ1').getContext('2d');
+    const q1Labels = isMobile ? [
+      'ハガキでのお知らせ',
+      '所沢市広報',
+      ['ポスター', '（公民館・スーパー等）'],
+      '団員の紹介',
+      ['知人・友人・家族', 'からの紹介'],
+      '無回答',
+      ['当団SNS', '（Instagram）'],
+      '当団ホームページ',
+      'メールでのお知らせ',
+      '演奏会情報サイト'
+    ] : [
+      'ハガキでのお知らせ',
+      '所沢市広報',
+      'ポスター（公民館・スーパー等）',
+      '団員の紹介',
+      '知人・友人・家族からの紹介',
+      '無回答',
+      '当団SNS（Instagram）',
+      '当団ホームページ',
+      'メールでのお知らせ',
+      '演奏会情報サイト'
+    ];
+
+    const q1Data = [42, 34, 23, 15, 8, 6, 6, 5, 4, 2];
+    const q1Colors = [
+      '#F59E0B',
+      '#FBBF24',
+      '#38BDF8',
+      '#0EA5E9',
+      '#10B981',
+      '#64748B',
+      '#A855F7',
+      '#8B5CF6',
+      '#6366F1',
+      '#475569'
+    ];
+
+    new Chart(ctxQ1, {
+      type: 'bar',
+      data: {
+        labels: q1Labels,
+        datasets: [{
+          label: '回答件数',
+          data: q1Data,
+          backgroundColor: q1Colors,
+          borderRadius: 6,
+          barThickness: isMobile ? 16 : 20
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: {
+          padding: { right: isMobile ? 36 : 42 }
+        },
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            backgroundColor: '#0F172A',
+            borderColor: '#334155',
+            borderWidth: 1,
+            padding: 10,
+            callbacks: {
+              title: (items) => Array.isArray(items[0].label) ? items[0].label.join('') : items[0].label,
+              label: (ctx) => ` ${ctx.raw} 件`
+            }
+          },
+          datalabels: {
+            anchor: 'end',
+            align: 'end',
+            color: '#F8FAFC',
+            font: { weight: 'bold', size: isMobile ? 11 : 12 },
+            formatter: (val) => `${val}件`
+          }
+        },
+        scales: {
+          x: {
+            beginAtZero: true,
+            max: 48,
+            grid: { color: commonGridColor },
+            ticks: { color: '#94A3B8', font: { size: 10 } }
+          },
+          y: {
+            grid: { display: false },
+            ticks: {
+              color: '#E2E8F0',
+              font: { size: isMobile ? 10 : 12, weight: '500' },
+              autoSkip: false
+            }
+          }
+        }
+      }
+    });
+
+    // 2. 設問②：来場回数（ドーナツチャート）
+    const ctxQ2 = document.getElementById('chartQ2').getContext('2d');
+    const q2Labels = ['10回以上', '3〜5回目', '初めて', '2回目', '無回答', '6〜9回目'];
+    const q2Data = [44, 31, 29, 16, 8, 6];
+    const q2Colors = ['#F59E0B', '#10B981', '#38BDF8', '#A855F7', '#475569', '#06B6D4'];
+
+    new Chart(ctxQ2, {
+      type: 'doughnut',
+      data: {
+        labels: q2Labels,
+        datasets: [{
+          data: q2Data,
+          backgroundColor: q2Colors,
+          borderColor: '#1E293B',
+          borderWidth: 3,
+          hoverOffset: 6
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        cutout: '58%',
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: {
+              color: '#E2E8F0',
+              padding: 12,
+              font: { size: 11 },
+              usePointStyle: true,
+              pointStyle: 'circle'
+            }
+          },
+          tooltip: {
+            backgroundColor: '#0F172A',
+            borderColor: '#334155',
+            borderWidth: 1,
+            callbacks: {
+              label: (ctx) => {
+                const total = 134;
+                const pct = ((ctx.raw / total) * 100).toFixed(1);
+                return ` ${ctx.label}: ${ctx.raw}名 (${pct}%)`;
+              }
+            }
+          },
+          datalabels: {
+            color: '#FFFFFF',
+            font: { weight: 'bold', size: 11 },
+            formatter: (val) => val >= 8 ? `${val}名` : ''
+          }
+        }
+      }
+    });
+
+    // 3. 設問⑥：回答者年代分布
+    const ctxQ6 = document.getElementById('chartQ6').getContext('2d');
+    new Chart(ctxQ6, {
+      type: 'bar',
+      data: {
+        labels: ['10代以下', '20〜30代', '40〜50代', '60代', '70代', '80〜90代'],
+        datasets: [{
+          label: '人数',
+          data: [2, 3, 3, 3, 19, 28],
+          backgroundColor: [
+            '#38BDF8',
+            '#38BDF8',
+            '#38BDF8',
+            '#10B981',
+            '#FBBF24',
+            '#F59E0B'
+          ],
+          borderRadius: 6,
+          barThickness: isMobile ? 24 : 32
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: {
+          padding: { top: 24 }
+        },
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            backgroundColor: '#0F172A',
+            borderColor: '#334155',
+            borderWidth: 1,
+            callbacks: {
+              label: (ctx) => ` ${ctx.raw} 名`
+            }
+          },
+          datalabels: {
+            anchor: 'end',
+            align: 'end',
+            color: '#F8FAFC',
+            font: { weight: 'bold', size: 11 },
+            formatter: (val) => `${val}名`
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            max: 34,
+            grid: { color: commonGridColor },
+            ticks: { color: '#94A3B8', font: { size: 10 } }
+          },
+          x: {
+            grid: { display: false },
+            ticks: { color: '#E2E8F0', font: { size: isMobile ? 10 : 11, weight: '500' } }
+          }
+        }
+      }
+    });
+
+    // 4. 設問③：プログラム別人気曲横棒グラフ（スマホ2行折り返し対応）
+    function createPartChart(canvasId, labels, data, accentColor) {
+      const ctx = document.getElementById(canvasId).getContext('2d');
+      const bgColors = data.map((_, idx) => idx === 0 ? '#F59E0B' : accentColor);
+
+      new Chart(ctx, {
+        type: 'bar',
+        data: {
+          labels: labels,
+          datasets: [{
+            data: data,
+            backgroundColor: bgColors,
+            borderRadius: 5,
+            barThickness: isMobile ? 15 : 18
+          }]
+        },
+        options: {
+          indexAxis: 'y',
+          responsive: true,
+          maintainAspectRatio: false,
+          layout: {
+            padding: { right: 38 }
+          },
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              backgroundColor: '#0F172A',
+              borderColor: '#334155',
+              borderWidth: 1,
+              callbacks: {
+                title: (items) => Array.isArray(items[0].label) ? items[0].label.join('') : items[0].label,
+                label: (ctx) => ` ${ctx.raw} 票`
+              }
+            },
+            datalabels: {
+              anchor: 'end',
+              align: 'end',
+              color: '#F8FAFC',
+              font: { weight: 'bold', size: 11 },
+              formatter: (val) => `${val}票`
+            }
+          },
+          scales: {
+            x: {
+              beginAtZero: true,
+              max: 74,
+              grid: { color: commonGridColor },
+              ticks: { display: false }
+            },
+            y: {
+              grid: { display: false },
+              ticks: {
+                color: '#E2E8F0',
+                font: { size: isMobile ? 10 : 11, weight: '500' },
+                autoSkip: false
+              }
+            }
+          }
+        }
+      });
+    }
+
+    // 第1部チャート
+    createPartChart(
+      'chartPart1',
+      isMobile ? [
+        ['美空ひばり', 'メドレー'],
+        ['ディズニー・', 'ファンティリュージョン！'],
+        '美中の美',
+        '勇気100%',
+        '明日晴れるかな'
+      ] : [
+        '美空ひばりメドレー',
+        'ディズニー・ファンティリュージョン！',
+        '美中の美',
+        '勇気100%',
+        '明日晴れるかな'
+      ],
+      [64, 53, 44, 36, 32],
+      '#38BDF8'
+    );
+
+    // 第2部チャート
+    createPartChart(
+      'chartPart2',
+      isMobile ? [
+        ['サックス', 'アンサンブル'],
+        ['フルート', 'アンサンブル'],
+        ['管打楽器', 'アンサンブル'],
+        ['クラリネット', 'アンサンブル'],
+        ['トランペット', 'アンサンブル'],
+        ['ホルン', 'アンサンブル']
+      ] : [
+        'サックスアンサンブル',
+        'フルートアンサンブル',
+        '管打楽器アンサンブル',
+        'クラリネットアンサンブル',
+        'トランペットアンサンブル',
+        'ホルンアンサンブル'
+      ],
+      [53, 52, 50, 42, 37, 36],
+      '#38BDF8'
+    );
+
+    // 第3部チャート
+    createPartChart(
+      'chartPart3',
+      isMobile ? [
+        'クリスマスッシーモ！',
+        ['恋人たちの', 'クリスマス'],
+        '赤鼻のトナカイ',
+        ['ウィンター・', 'ワンダーランド'],
+        ['ウィー アー', 'オール アローン']
+      ] : [
+        'クリスマスッシーモ！',
+        '恋人たちのクリスマス',
+        '赤鼻のトナカイ',
+        'ウィンター・ワンダーランド',
+        'ウィー アー オール アローン'
+      ],
+      [52, 46, 41, 39, 31],
+      '#10B981'
+    );
+
+    // プログラム部切り替えタブ制御
+    function filterPart(part) {
+      const tabs = ['all', 'p1', 'p2', 'p3'];
+      tabs.forEach(t => {
+        const btn = document.getElementById(`tab-${t}`);
+        if (t === part) {
+          btn.className = 'part-tab px-3 py-1.5 rounded-lg text-xs font-bold bg-amber-500 text-slate-950 transition-all';
+        } else {
+          btn.className = 'part-tab px-3 py-1.5 rounded-lg text-xs font-bold text-slate-300 hover:text-white transition-all';
+        }
+      });
+
+      const grid = document.getElementById('parts-grid');
+      const cards = {
+        p1: document.getElementById('card-p1'),
+        p2: document.getElementById('card-p2'),
+        p3: document.getElementById('card-p3')
+      };
+
+      if (part === 'all') {
+        grid.className = 'grid grid-cols-1 lg:grid-cols-3 gap-6';
+        Object.values(cards).forEach(c => c.classList.remove('hidden'));
+      } else {
+        grid.className = 'grid grid-cols-1 max-w-2xl mx-auto w-full gap-6';
+        Object.entries(cards).forEach(([key, card]) => {
+          if (key === part) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      }
+    }
+  </script>
+</body>
+</html>
