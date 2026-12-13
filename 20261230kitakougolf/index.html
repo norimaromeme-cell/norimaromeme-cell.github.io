@@ -1,0 +1,994 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>所沢北高吹奏楽部OB（+その友達）ゴルフコンペ＆忘年会 2026 しおり</title>
+  <!-- Google Fonts: Inter & Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', '"Noto Sans JP"', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              indigo: '#4f46e5',
+              purple: '#7c3aed',
+              sky: '#0ea5e9',
+              emerald: '#10b981',
+              amber: '#f59e0b',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans JP', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    /* 印刷用スタイル調整 */
+    @media print {
+      body {
+        background-color: #ffffff !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .print-break-inside {
+        break-inside: avoid;
+      }
+      .shadow-sm, .shadow-md, .shadow-lg {
+        box-shadow: none !important;
+        border: 1px solid #cbd5e1 !important;
+      }
+    }
+    /* ふわっと浮くアニメーション */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(2deg); }
+    }
+    .animate-float {
+      animation: floatSlow 4s ease-in-out infinite;
+    }
+    .animate-float-delayed {
+      animation: floatSlow 4.5s ease-in-out 1.2s infinite;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 selection:bg-indigo-100 selection:text-indigo-900">
+
+  <!-- 通知トースト（コピー完了などのメッセージ表示用） -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none">
+    <div class="bg-slate-900 text-white px-5 py-3 rounded-2xl shadow-lg flex items-center gap-2.5 text-sm font-medium">
+      <svg class="w-5 h-5 text-emerald-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+      </svg>
+      <span id="toast-message">コピーしました！</span>
+    </div>
+  </div>
+
+  <!-- メインコンテナ -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10 space-y-8">
+
+    <!-- 1. ヘッダーエリア（紫〜ブルー〜インディゴ系グラデーション） -->
+    <header class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-700 via-purple-700 to-blue-600 text-white shadow-lg p-6 sm:p-10">
+      <!-- 背景装飾SVG（音符・ゴルフボール・フラッグのイラスト） -->
+      <div class="absolute -right-8 -top-8 opacity-15 pointer-events-none select-none animate-float">
+        <svg class="w-64 h-64 text-white" viewBox="0 0 200 200" fill="currentColor">
+          <!-- ト音記号＆音符モチーフ -->
+          <path d="M135 25c-4 0-7 3-7 7v78.5c-5.2-3.5-12-5-19-3.5-12.5 2.7-21 13.5-18.8 24.2 2.2 10.7 14.2 17.2 26.7 14.5 10.6-2.3 18.2-10.5 18.9-19.6.1-.7.2-1.4.2-2.1V62l34-8v44.5c-5.2-3.5-12-5-19-3.5-12.5 2.7-21 13.5-18.8 24.2 2.2 10.7 14.2 17.2 26.7 14.5 11.4-2.5 19.3-11.8 19.1-21.7V32c0-3.9-3.1-7-7-7h-36z"/>
+          <circle cx="45" cy="55" r="14" opacity="0.7"/>
+          <path d="M52 20v35h-6V20h6z" opacity="0.7"/>
+        </svg>
+      </div>
+      <div class="absolute right-48 bottom-2 opacity-15 pointer-events-none select-none hidden md:block animate-float-delayed">
+        <!-- ゴルフピン＆ボールモチーフ -->
+        <svg class="w-36 h-36 text-white" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="4">
+          <line x1="60" y1="15" x2="60" y2="95" stroke-linecap="round"/>
+          <path d="M60 15 L95 28 L60 42 Z" fill="currentColor"/>
+          <ellipse cx="60" cy="96" rx="28" ry="8"/>
+          <circle cx="32" cy="84" r="8" fill="currentColor"/>
+        </svg>
+      </div>
+
+      <div class="relative z-10 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6">
+        <div class="space-y-4 max-w-3xl">
+          <!-- カテゴリバッジ＆日付バッジ -->
+          <div class="flex flex-wrap items-center gap-2">
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold tracking-wider uppercase bg-white/20 backdrop-blur-sm text-white border border-white/25">
+              <span>🎺</span> 2026 YEAR-END EVENT / 公式しおり
+            </span>
+            <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold bg-amber-400 text-slate-900 shadow-sm">
+              📅 2026年12月30日（水）開催
+            </span>
+          </div>
+
+          <!-- レポートタイトル -->
+          <h1 class="text-2xl sm:text-4xl lg:text-[2.5rem] font-black tracking-tight leading-tight">
+            所沢北高吹奏楽部OB（+その友達）<br class="hidden sm:inline">
+            ゴルフコンペ＆忘年会 2026
+          </h1>
+
+          <!-- 全体概要・目的の要約テキスト -->
+          <p class="text-indigo-100 text-sm sm:text-base leading-relaxed font-medium">
+            年末恒例！所沢北高吹奏楽部OB・OGと気心知れた仲間たちが集う親睦ゴルフコンペ＆大忘年会の公式しおりです。
+            昼は「富貴ゴルフ倶楽部」で青天井ペリア方式の熱戦を繰り広げ、夜は川越の個室居酒屋で豪華表彰式＆恒例プレゼント交換会を開催します！
+          </p>
+        </div>
+
+        <!-- 右側：幹事カード＆クイックアクション -->
+        <div class="flex flex-col sm:flex-row lg:flex-col gap-3 shrink-0">
+          <div class="bg-white/15 backdrop-blur-md border border-white/25 rounded-2xl p-4 text-sm">
+            <div class="text-indigo-200 text-xs font-bold uppercase tracking-wider mb-1">2026年度 幹事</div>
+            <div class="font-bold text-base flex items-center gap-2">
+              <span class="inline-block w-2 h-2 rounded-full bg-emerald-400"></span>
+              天野 薫・田中 紀彦
+            </div>
+            <div class="text-xs text-indigo-100 mt-1">※キャンセル連絡は12/23(水)まで！</div>
+          </div>
+          <button onclick="window.print()" class="no-print inline-flex items-center justify-center gap-2 bg-white text-indigo-700 hover:bg-indigo-50 font-bold text-sm px-4 py-3 rounded-2xl shadow-sm transition cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"></path>
+            </svg>
+            しおりを印刷 / PDF保存
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. 主要KPIカード（4列のグリッド） -->
+    <section aria-label="イベント重要指標" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+      <!-- KPI 1: 参加人数 -->
+      <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 flex flex-col justify-between hover:shadow-md transition">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-500">参加総数・編成</span>
+          <span class="w-10 h-10 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl">👥</span>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+            12 <span class="text-lg font-bold text-slate-500">名</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 font-medium">
+            3組編成（各組4名）・昼夜とも全員参加予定
+          </p>
+        </div>
+      </div>
+
+      <!-- KPI 2: 昼の部 集合時間 -->
+      <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 flex flex-col justify-between hover:shadow-md transition">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">昼の部 現地集合</span>
+          <span class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl">⛳</span>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-black text-emerald-600 tracking-tight">
+            7:30 <span class="text-lg font-bold text-emerald-700">厳守</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 font-medium">
+            1組目 OUT 08:10 スタート（富貴ゴルフ倶楽部）
+          </p>
+        </div>
+      </div>
+
+      <!-- KPI 3: 夜の部 開始時間 -->
+      <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 flex flex-col justify-between hover:shadow-md transition">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-purple-600">夜の部 忘年会開始</span>
+          <span class="w-10 h-10 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center text-xl">🍻</span>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-black text-purple-600 tracking-tight">
+            19:00 <span class="text-lg font-bold text-purple-700">〜</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 font-medium">
+            函館海や 川越店（2時間飲み放題付きコース）
+          </p>
+        </div>
+      </div>
+
+      <!-- KPI 4: 当日必要予算 -->
+      <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-5 sm:p-6 flex flex-col justify-between hover:shadow-md transition">
+        <div class="flex items-center justify-between mb-3">
+          <span class="text-xs font-bold uppercase tracking-wider text-amber-600">当日必要予算目安</span>
+          <span class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl">💴</span>
+        </div>
+        <div>
+          <div class="text-3xl sm:text-4xl font-black text-slate-900 tracking-tight">
+            25,790 <span class="text-lg font-bold text-slate-500">円</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-600 mt-2 font-medium">
+            ゴルフ代 18,790円 ＋ 忘年会・景品代 7,000円
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 詳細分析＆イベントガイドセクション -->
+
+    <!-- セクション1：メンバー構成＆属性分析 -->
+    <section class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 sm:p-8 space-y-6 print-break-inside">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-indigo-600 text-white flex items-center justify-center font-black text-lg shadow-sm">
+            1
+          </div>
+          <div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">メンバー構成＆パート属性分析</h2>
+            <p class="text-xs sm:text-sm text-slate-500">参加12名の出身コミュニティ・吹奏楽パート・男女比のダッシュボード分析</p>
+          </div>
+        </div>
+        <!-- 吹奏楽ミニイラスト -->
+        <div class="flex items-center gap-2 text-indigo-600 bg-indigo-50 px-3.5 py-2 rounded-xl text-xs font-bold self-start sm:self-auto">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+          </svg>
+          <span>音楽×ゴルフの異色コラボ編成！</span>
+        </div>
+      </div>
+
+      <!-- データから読み取れる傾向・示唆の解説文 -->
+      <div class="bg-slate-50 rounded-2xl p-4 sm:p-5 border border-slate-200/70">
+        <div class="flex items-start gap-3">
+          <span class="text-xl mt-0.5">📊</span>
+          <div class="space-y-1.5 text-sm text-slate-700 leading-relaxed">
+            <p class="font-bold text-slate-900">【メンバー構成の傾向とポイント】</p>
+            <p>
+              全12名のうち<strong>所沢北高吹奏楽部OB/OGが8名（66.7%）</strong>と中核を担い、さらに他校吹奏楽部OG・所沢北高OB・ビジネスパートナーの「フレンズ枠」が<strong>4名（33.3%）</strong>加わるバランスの良い構成です。
+              楽器パート別では<strong>トロンボーン勢が3名で最大勢力</strong>となっており、金管・木管・打楽器がバランス良く各組に分散配置されています。男女比は<strong>男性8名：女性4名（2:1）</strong>で、全3組すべてに女性メンバーがバランスよく配置されています。
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- グラフ配置エリア（3カラム横並び） -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- グラフ1: 棒グラフ（吹奏楽パート＆所属分布） -->
+        <div class="bg-slate-50/70 rounded-2xl border border-slate-200/60 p-4 sm:p-5 flex flex-col">
+          <h3 class="text-sm font-bold text-slate-800 mb-1 flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span>
+            担当パート＆フレンズ枠分布
+          </h3>
+          <p class="text-xs text-slate-500 mb-4">トロンボーン勢が3名でトップ！</p>
+          <div class="relative h-56 w-full mt-auto">
+            <canvas id="partChart"></canvas>
+          </div>
+        </div>
+
+        <!-- グラフ2: ドーナツグラフ（出身・コミュニティ割合） -->
+        <div class="bg-slate-50/70 rounded-2xl border border-slate-200/60 p-4 sm:p-5 flex flex-col">
+          <h3 class="text-sm font-bold text-slate-800 mb-1 flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-purple-500"></span>
+            出身・コミュニティ構成比
+          </h3>
+          <p class="text-xs text-slate-500 mb-4">所沢北吹奏楽部OB/OG vs フレンズ枠</p>
+          <div class="relative h-56 w-full mt-auto flex items-center justify-center">
+            <canvas id="communityChart"></canvas>
+          </div>
+        </div>
+
+        <!-- グラフ3: ドーナツグラフ（男女比・組バランス） -->
+        <div class="bg-slate-50/70 rounded-2xl border border-slate-200/60 p-4 sm:p-5 flex flex-col">
+          <h3 class="text-sm font-bold text-slate-800 mb-1 flex items-center gap-1.5">
+            <span class="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+            男女比率（全3組均等配置）
+          </h3>
+          <p class="text-xs text-slate-500 mb-4">男性8名（67%）・女性4名（33%）</p>
+          <div class="relative h-56 w-full mt-auto flex items-center justify-center">
+            <canvas id="genderChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション2：【昼の部】ゴルフコンペ開催要項＆組み合わせ表 -->
+    <section class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 sm:p-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-emerald-600 text-white flex items-center justify-center font-black text-lg shadow-sm">
+            2
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-md mb-1">
+              ☀️ DAYTIME SESSION
+            </div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">【昼の部】ゴルフコンペ2026 開催要項</h2>
+          </div>
+        </div>
+        <!-- ゴルフイラストバッジ -->
+        <div class="flex items-center gap-2 bg-emerald-50 border border-emerald-200/70 text-emerald-800 px-4 py-2 rounded-2xl text-xs font-bold self-start sm:self-auto">
+          <span class="text-lg">🏌️‍♂️</span>
+          <span>目指せベスグロ＆青天井ペリア優勝！</span>
+        </div>
+      </div>
+
+      <!-- 基本情報＆PGMアプリ案内グリッド -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- 左7カラム：会場・料金・スケジュール -->
+        <div class="lg:col-span-7 bg-slate-50 rounded-2xl border border-slate-200/80 p-5 sm:p-6 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold text-emerald-600 uppercase tracking-wider">ゴルフ場・会場</span>
+              <h3 class="text-lg sm:text-xl font-black text-slate-900 mt-0.5">富貴ゴルフ倶楽部（PGM）</h3>
+              <p class="text-sm text-slate-600 mt-1 flex items-center gap-1.5">
+                <span>📍</span> 埼玉県比企郡吉見町大字江綱817-5
+                <button onclick="copyText('埼玉県比企郡吉見町大字江綱817-5', 'ゴルフ場の住所をコピーしました！')" class="no-print text-xs bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 px-2 py-0.5 rounded-md font-medium transition cursor-pointer">
+                  住所コピー
+                </button>
+              </p>
+            </div>
+            <a href="https://maps.app.goo.gl/rftrwfTSBiwa9L557" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition shrink-0">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+              </svg>
+              Googleマップを開く
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+            <div class="bg-white rounded-xl p-3.5 border border-slate-200/70">
+              <div class="text-xs font-bold text-slate-500">集合時間・スタート</div>
+              <div class="text-base font-black text-rose-600 mt-0.5">7:30 までに現地入り厳守</div>
+              <div class="text-xs text-slate-600 mt-1">1組目が 08:10 OUTスタートのため余裕を持ってお越しください。</div>
+            </div>
+            <div class="bg-white rounded-xl p-3.5 border border-slate-200/70">
+              <div class="text-xs font-bold text-slate-500">プレー料金（昼食付）</div>
+              <div class="text-base font-black text-slate-900 mt-0.5">税込総額 18,790円</div>
+              <div class="text-[11px] text-slate-500 mt-1">内訳：税別 16,628円 / 消費税 1,662円 / 利用税等 500円</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右5カラム：PGMアプリ事前登録のお願い -->
+        <div class="lg:col-span-5 bg-gradient-to-br from-sky-50 to-indigo-50 rounded-2xl border border-sky-200/80 p-5 sm:p-6 flex flex-col justify-between space-y-4">
+          <div class="space-y-2">
+            <div class="inline-flex items-center gap-1.5 bg-sky-600 text-white text-xs font-bold px-2.5 py-1 rounded-lg">
+              📱 事前準備のおすすめ
+            </div>
+            <h3 class="text-base sm:text-lg font-extrabold text-slate-900">PGMアプリでスマートチェックイン！</h3>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+              富貴ゴルフ倶楽部は「PGM」のゴルフ場です。事前に<strong>PGMアプリをダウンロード＆登録</strong>しておくと、当日のチェックインも精算も驚くほどスムーズになります！まだの方はぜひ事前にご登録ください。
+            </p>
+          </div>
+          <a href="https://www.pacificgolf.co.jp/selfregister/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-sky-600 hover:bg-sky-700 text-white font-bold text-sm px-4 py-3 rounded-xl shadow-sm transition">
+            <span>PGM セルフチェックイン登録ページへ</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- スタート時間・組み合わせ表（1組目〜3組目） -->
+      <div class="space-y-4 pt-2">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <h3 class="text-lg font-extrabold text-slate-900 flex items-center gap-2">
+            <span>🏌️</span> スタート時間・組み合わせ表（全3組・12名）
+          </h3>
+          <span class="text-xs font-bold text-slate-500">※全組 OUTコース スタート</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+          <!-- 1組目 -->
+          <div class="rounded-2xl border-2 border-indigo-200 bg-white overflow-hidden shadow-sm flex flex-col print-break-inside">
+            <div class="bg-indigo-600 text-white px-5 py-3.5 flex items-center justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-200">GROUP 01</span>
+                <div class="text-lg font-black">1組目</div>
+              </div>
+              <div class="text-right">
+                <span class="inline-block bg-white text-indigo-700 font-black text-sm px-3 py-1 rounded-xl">
+                  OUT 08:10
+                </span>
+              </div>
+            </div>
+            <!-- 1組目ミッションバナー -->
+            <div class="bg-amber-50 border-b border-amber-200 px-4 py-2.5 flex items-center gap-2 text-xs font-bold text-amber-900">
+              <span class="text-base">🚩</span>
+              <span>ミッション：ドラコン・ニアピン旗の「設置」担当！</span>
+            </div>
+            <ul class="divide-y divide-slate-100 p-4 space-y-2.5 flex-1">
+              <li class="pt-1 first:pt-0">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-slate-900 text-base">目野 英郷</span>
+                  <span class="text-xs font-bold bg-indigo-50 text-indigo-700 px-2.5 py-0.5 rounded-full">🎺 トロンボーン</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">所沢北高校吹奏楽部OB</p>
+              </li>
+              <li class="pt-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-slate-900 text-base">見澤 孝之</span>
+                  <span class="text-xs font-bold bg-purple-50 text-purple-700 px-2.5 py-0.5 rounded-full">🎷 アルトサックス</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">所沢北高校吹奏楽部OB</p>
+              </li>
+              <li class="pt-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-slate-900 text-base">有薗 直美</span>
+                  <span class="text-xs font-bold bg-pink-50 text-pink-700 px-2.5 py-0.5 rounded-full">🎺 トロンボーン</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">狭山ヶ丘高校吹奏楽部OG</p>
+              </li>
+              <li class="pt-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-slate-900 text-base">宇野 希望</span>
+                  <span class="text-xs font-bold bg-sky-50 text-sky-700 px-2.5 py-0.5 rounded-full">⚖️ フレンズ枠</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">司法書士事務所勤務（ミサワホーム取引先）</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 2組目 -->
+          <div class="rounded-2xl border-2 border-purple-200 bg-white overflow-hidden shadow-sm flex flex-col print-break-inside">
+            <div class="bg-purple-600 text-white px-5 py-3.5 flex items-center justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-purple-200">GROUP 02</span>
+                <div class="text-lg font-black">2組目</div>
+              </div>
+              <div class="text-right">
+                <span class="inline-block bg-white text-purple-700 font-black text-sm px-3 py-1 rounded-xl">
+                  OUT 08:17
+                </span>
+              </div>
+            </div>
+            <div class="bg-purple-50 border-b border-purple-100 px-4 py-2.5 flex items-center gap-2 text-xs font-bold text-purple-900">
+              <span class="text-base">🎵</span>
+              <span>金管・木管・打楽器のオールスター編成！</span>
+            </div>
+            <ul class="divide-y divide-slate-100 p-4 space-y-2.5 flex-1">
+              <li class="pt-1 first:pt-0">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-1.5">
+                    <span class="font-extrabold text-slate-900 text-base">田中 紀彦</span>
+                    <span class="text-[10px] font-black bg-amber-400 text-slate-900 px-1.5 py-0.5 rounded">幹事</span>
+                  </div>
+                  <span class="text-xs font-bold bg-amber-50 text-amber-700 px-2.5 py-0.5 rounded-full">🎺 トランペット</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">所沢北高校吹奏楽部OB＆ミサワホーム</p>
+              </li>
+              <li class="pt-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-slate-900 text-base">関根 隆</span>
+                  <span class="text-xs font-bold bg-indigo-50 text-indigo-700 px-2.5 py-0.5 rounded-full">📯 ホルン</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">所沢北高校吹奏楽部OB</p>
+              </li>
+              <li class="pt-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-slate-900 text-base">木原 一</span>
+                  <span class="text-xs font-bold bg-emerald-50 text-emerald-700 px-2.5 py-0.5 rounded-full">🎶 クラリネット</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">所沢北高校吹奏楽部OB</p>
+              </li>
+              <li class="pt-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-slate-900 text-base">保坂 麻里</span>
+                  <span class="text-xs font-bold bg-rose-50 text-rose-700 px-2.5 py-0.5 rounded-full">🥁 パーカッション</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">所沢北高校吹奏楽部OG</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- 3組目 -->
+          <div class="rounded-2xl border-2 border-emerald-200 bg-white overflow-hidden shadow-sm flex flex-col print-break-inside">
+            <div class="bg-emerald-600 text-white px-5 py-3.5 flex items-center justify-between">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-200">GROUP 03</span>
+                <div class="text-lg font-black">3組目</div>
+              </div>
+              <div class="text-right">
+                <span class="inline-block bg-white text-emerald-700 font-black text-sm px-3 py-1 rounded-xl">
+                  OUT 08:24
+                </span>
+              </div>
+            </div>
+            <!-- 3組目ミッションバナー -->
+            <div class="bg-amber-50 border-b border-amber-200 px-4 py-2.5 flex items-center gap-2 text-xs font-bold text-amber-900">
+              <span class="text-base">🏁</span>
+              <span>ミッション：ドラコン・ニアピン旗の「回収」担当！</span>
+            </div>
+            <ul class="divide-y divide-slate-100 p-4 space-y-2.5 flex-1">
+              <li class="pt-1 first:pt-0">
+                <div class="flex items-center justify-between">
+                  <div class="flex items-center gap-1.5">
+                    <span class="font-extrabold text-slate-900 text-base">天野 薫</span>
+                    <span class="text-[10px] font-black bg-amber-400 text-slate-900 px-1.5 py-0.5 rounded">幹事</span>
+                  </div>
+                  <span class="text-xs font-bold bg-indigo-50 text-indigo-700 px-2.5 py-0.5 rounded-full">🎺 トロンボーン</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">所沢北高校吹奏楽部OB</p>
+              </li>
+              <li class="pt-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-slate-900 text-base">井手 誠</span>
+                  <span class="text-xs font-bold bg-sky-50 text-sky-700 px-2.5 py-0.5 rounded-full">🤝 所沢北OB</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">所沢北高校OB・天野さんの友人</p>
+              </li>
+              <li class="pt-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-slate-900 text-base">滝本 剛</span>
+                  <span class="text-xs font-bold bg-sky-50 text-sky-700 px-2.5 py-0.5 rounded-full">🏢 所沢北OB</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">所沢北高校OB・ミサワホーム勤務</p>
+              </li>
+              <li class="pt-2.5">
+                <div class="flex items-center justify-between">
+                  <span class="font-extrabold text-slate-900 text-base">木原 智美</span>
+                  <span class="text-xs font-bold bg-purple-50 text-purple-700 px-2.5 py-0.5 rounded-full">🎷 テナーサックス</span>
+                </div>
+                <p class="text-xs text-slate-500 mt-0.5">所沢北高校吹奏楽部OG</p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- アトラクション＆競技ルール解説 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-2 print-break-inside">
+        <!-- ドラコン・ニアピン対象ホール -->
+        <div class="lg:col-span-5 bg-amber-50/70 rounded-2xl border border-amber-200/80 p-5 space-y-4">
+          <div class="flex items-center gap-2">
+            <span class="text-2xl">🚩</span>
+            <h3 class="text-base sm:text-lg font-extrabold text-slate-900">ドラコン・ニアピン対象ホール</h3>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div class="bg-white rounded-xl p-3.5 border border-amber-200/70 shadow-xs">
+              <div class="text-xs font-extrabold text-rose-600 uppercase">🚀 ドラコン</div>
+              <div class="mt-1.5 space-y-1 text-sm font-black text-slate-800">
+                <div>OUT：<span class="text-lg text-rose-600">8番</span> ホール</div>
+                <div>IN ：<span class="text-lg text-rose-600">15番</span> ホール</div>
+              </div>
+            </div>
+            <div class="bg-white rounded-xl p-3.5 border border-amber-200/70 shadow-xs">
+              <div class="text-xs font-extrabold text-sky-600 uppercase">🎯 ニアピン</div>
+              <div class="mt-1.5 space-y-1 text-sm font-black text-slate-800">
+                <div>OUT：<span class="text-lg text-sky-600">3番</span> ホール</div>
+                <div>IN ：<span class="text-lg text-sky-600">13番</span> ホール</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-amber-100/80 border border-amber-300 rounded-xl p-3.5 text-xs text-amber-950 space-y-1">
+            <div class="font-extrabold flex items-center gap-1.5">
+              <span>⚠️ 旗の設置・回収のお願い</span>
+            </div>
+            <p class="leading-relaxed">
+              <strong>1組目</strong>は対象ホールでの<strong>旗の設置</strong>を、<strong>3組目</strong>は最終通過時の<strong>旗の回収</strong>を忘れずにお願いいたします！
+            </p>
+          </div>
+        </div>
+
+        <!-- 青天井ペリア方式＆表彰ルール -->
+        <div class="lg:col-span-7 bg-indigo-50/60 rounded-2xl border border-indigo-200/80 p-5 space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="text-2xl">🏆</span>
+              <h3 class="text-base sm:text-lg font-extrabold text-slate-900">表彰＆「青天井」ぺリア方式ルール</h3>
+            </div>
+            <span class="text-xs font-bold bg-indigo-600 text-white px-3 py-1 rounded-full">個人戦 ＋ チーム戦開催！</span>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slate-700 leading-relaxed">
+            結果発表は夜の忘年会にて行います！優勝・順位賞・ブービー賞などの個人賞に加え、今年は<strong>チーム戦</strong>も実施。
+            集計は制限が一切ない<strong>「ぺリア方式・ホール上限カットなし・ハンディ上限なし」</strong>のため、初心者や大叩きした方にも大逆転優勝のチャンスがあります！
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div class="bg-white rounded-xl p-3 border border-indigo-100">
+              <div class="text-xs font-extrabold text-indigo-700">① 隠しホール：6ホール</div>
+              <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                18ホール中から選ばれた6ホール（OUT3・IN3）のスコアのみでHDCPを算出します。
+              </p>
+            </div>
+            <div class="bg-white rounded-xl p-3 border border-indigo-100">
+              <div class="text-xs font-extrabold text-indigo-700">② ホール上限カットなし</div>
+              <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                隠しホールでトリプルボギーや＋10を叩いても打ち切りなし！打数をそのまま計算します。
+              </p>
+            </div>
+            <div class="bg-white rounded-xl p-3 border border-indigo-100">
+              <div class="text-xs font-extrabold text-indigo-700">③ ハンディ上限なし</div>
+              <p class="text-[11px] text-slate-600 mt-1 leading-relaxed">
+                算出されたHDCPが「36」や「40」を超えても切り捨てず、そのまま適用する青天井ルール！
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション3：【夜の部】忘年会＆表彰式・個人賞プレゼント交換 -->
+    <section class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 sm:p-8 space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-slate-100 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-purple-600 text-white flex items-center justify-center font-black text-lg shadow-sm">
+            3
+          </div>
+          <div>
+            <div class="inline-flex items-center gap-1.5 text-xs font-bold text-purple-700 bg-purple-50 px-2.5 py-0.5 rounded-md mb-1">
+              🌙 NIGHT SESSION
+            </div>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">【夜の部】大忘年会＆表彰式・個人賞交換会</h2>
+          </div>
+        </div>
+        <!-- 乾杯イラストバッジ -->
+        <div class="flex items-center gap-2 bg-purple-50 border border-purple-200/70 text-purple-800 px-4 py-2 rounded-2xl text-xs font-bold self-start sm:self-auto">
+          <span class="text-lg">🍻</span>
+          <span>19:00 乾杯！豪華景品＆プレゼント交換</span>
+        </div>
+      </div>
+
+      <!-- 店舗情報＆会費・キャンセル規定 -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 print-break-inside">
+        <!-- 店舗カード -->
+        <div class="lg:col-span-7 bg-slate-50 rounded-2xl border border-slate-200/80 p-5 sm:p-6 space-y-4">
+          <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-3">
+            <div>
+              <span class="text-xs font-bold text-purple-600 uppercase tracking-wider">忘年会会場（12名予約確定）</span>
+              <h3 class="text-lg sm:text-xl font-black text-slate-900 mt-0.5">宴会個室と旬の鮮魚 函館海や 川越店</h3>
+              <div class="mt-2 space-y-1 text-xs sm:text-sm text-slate-600">
+                <p class="flex items-center gap-1.5">
+                  <span>📍</span> 川越市脇田町7-1 鳥熊ビル2F
+                  <button onclick="copyText('川越市脇田町7-1 鳥熊ビル2F', 'お店の住所をコピーしました！')" class="no-print text-xs bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 px-2 py-0.5 rounded-md font-medium transition cursor-pointer">
+                    住所コピー
+                  </button>
+                </p>
+                <p class="flex items-center gap-1.5">
+                  <span>📞</span> <a href="tel:05054860377" class="font-bold text-slate-800 hover:underline">050-5486-0377</a>
+                </p>
+                <p class="flex items-center gap-1.5">
+                  <span>🕖</span> <strong>2026年12月30日（水） 19:00〜</strong>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="https://maps.app.goo.gl/8Tjaa4JnMw5uBiAK9" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-purple-600 hover:bg-purple-700 text-white text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl shadow-sm transition">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+              </svg>
+              Googleマップを開く
+            </a>
+            <a href="https://r.gnavi.co.jp/a343304/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 text-xs sm:text-sm font-bold px-4 py-2.5 rounded-xl transition">
+              <span>🍽️ ぐるなび店舗ページを見る</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 会費＆キャンセル規定アラート -->
+        <div class="lg:col-span-5 flex flex-col justify-between gap-4">
+          <div class="bg-purple-50/80 rounded-2xl border border-purple-200 p-5">
+            <div class="text-xs font-bold text-purple-700 uppercase tracking-wider">当日会場にて徴収</div>
+            <div class="flex items-baseline gap-2 mt-1">
+              <span class="text-3xl font-black text-slate-900">7,000円</span>
+              <span class="text-xs font-bold text-slate-600">/ 1名様（現金ご用意ください）</span>
+            </div>
+            <div class="mt-2 text-xs text-slate-700 space-y-1">
+              <p>・忘年会コース代：<strong>5,000円</strong>（2時間飲み放題付 三元豚のローストコース）</p>
+              <p>・コンペ景品代　：<strong>2,000円</strong></p>
+            </div>
+          </div>
+
+          <div class="bg-rose-50 rounded-2xl border border-rose-200 p-4 flex items-start gap-3">
+            <span class="text-xl shrink-0">🚨</span>
+            <div class="text-xs text-rose-900 space-y-1">
+              <div class="font-extrabold text-sm text-rose-700">キャンセル期限：12月23日（水）まで！</div>
+              <p class="leading-relaxed">
+                お店には全員参加（12名）で人数確定いたします。万一キャンセルされる場合はお早めにご連絡ください。<strong>12/23を過ぎるとキャンセル料が発生</strong>しますのでご了承ください。
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 恒例！「個人賞（プレゼント交換）」案内 -->
+      <div class="bg-gradient-to-r from-amber-50 via-orange-50 to-rose-50 rounded-2xl border border-amber-200/90 p-5 sm:p-6 space-y-4 print-break-inside">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div class="flex items-center gap-2.5">
+            <span class="text-2xl sm:text-3xl">🎁</span>
+            <div>
+              <span class="text-xs font-extrabold text-amber-700 uppercase tracking-wider">全員に景品が行き渡る恒例企画！</span>
+              <h3 class="text-lg sm:text-xl font-black text-slate-900">おさらい：「個人賞（〇〇賞）」プレゼントご準備のお願い</h3>
+            </div>
+          </div>
+          <span class="inline-flex items-center gap-1 bg-rose-600 text-white text-xs font-bold px-3 py-1 rounded-full self-start sm:self-auto">
+            🤫 表彰式まで中身はヒミツ！
+          </span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs sm:text-sm text-slate-700">
+          <div class="bg-white/90 rounded-xl p-4 border border-amber-200/60">
+            <div class="font-extrabold text-amber-800 mb-1">① どんな仕組み？</div>
+            <p class="leading-relaxed">
+              各自持参した賞品を<strong>「〇〇賞」</strong>（例：田中さんが用意したら「田中賞」）としてランダムに順位へ割り振り、該当順位の人が当選するクリスマス会風のプレゼント交換です！
+            </p>
+          </div>
+          <div class="bg-white/90 rounded-xl p-4 border border-amber-200/60">
+            <div class="font-extrabold text-amber-800 mb-1">② 何を用意すればいい？</div>
+            <p class="leading-relaxed">
+              ウケ狙い、地元の名産品、会社のノベルティ、ゴルフ関連グッズ、日用品・消耗品など<strong>何でもOK！</strong>全てはみなさんのセンスにお任せします。
+            </p>
+          </div>
+          <div class="bg-white/90 rounded-xl p-4 border border-amber-200/60">
+            <div class="font-extrabold text-amber-800 mb-1">③ 予算＆ルールは？</div>
+            <p class="leading-relaxed">
+              予算は特に決めませんが<strong>「常識の範囲内」</strong>でお願いします。また、ワクワク感を保つため<strong>当日の表彰式まで中身は内緒</strong>にしておいてください！
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション4：参加者用 持ち物・事前準備チェックリスト -->
+    <section class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 sm:p-8 space-y-5 no-print">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-slate-100 pb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-slate-800 text-white flex items-center justify-center font-black text-lg shadow-sm">
+            ✓
+          </div>
+          <div>
+            <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">当日までの準備チェックリスト（タップで完了チェック）</h2>
+            <p class="text-xs text-slate-500">忘れ物ゼロで12月30日を迎えましょう！（ブラウザにチェック状態が保存されます）</p>
+          </div>
+        </div>
+        <button onclick="resetChecklist()" class="text-xs font-bold text-slate-500 hover:text-slate-800 underline self-start sm:self-auto cursor-pointer">
+          チェックをリセット
+        </button>
+      </div>
+
+      <div id="checklist-container" class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        <!-- JSで動的にレンダリング -->
+      </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="text-center text-xs text-slate-500 py-4 space-y-1">
+      <p class="font-bold text-slate-700">所沢北高吹奏楽部OB（+その友達）ゴルフコンペ＆忘年会 2026 実行委員会</p>
+      <p>幹事：天野 薫・田中 紀彦 ／ 2026年12月30日（水）開催</p>
+    </footer>
+
+  </div>
+
+  <!-- JavaScript: Chart.js グラフ描画 & インタラクティブ機能 -->
+  <script>
+    // 1. トースト通知機能
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const msgEl = document.getElementById('toast-message');
+      msgEl.textContent = message;
+      toast.classList.remove('translate-y-20', 'opacity-0');
+      setTimeout(() => {
+        toast.classList.add('translate-y-20', 'opacity-0');
+      }, 2800);
+    }
+
+    // 2. クリップボードコピー機能（iFrame互換 execCommand 対応）
+    function copyText(text, successMessage) {
+      try {
+        const textArea = document.createElement('textarea');
+        textArea.value = text;
+        textArea.style.position = 'fixed';
+        textArea.style.left = '-9999px';
+        document.body.appendChild(textArea);
+        textArea.focus();
+        textArea.select();
+        document.execCommand('copy');
+        document.body.removeChild(textArea);
+        showToast(successMessage || 'コピーしました！');
+      } catch (err) {
+        showToast('コピーに失敗しました');
+      }
+    }
+
+    // 3. Chart.js グラフ初期化
+    window.addEventListener('DOMContentLoaded', () => {
+      // 共通フォント設定
+      Chart.defaults.font.family = "'Inter', 'Noto Sans JP', sans-serif";
+      Chart.defaults.color = '#475569';
+
+      // グラフ1：吹奏楽パート＆所属分布（棒グラフ）
+      const partCtx = document.getElementById('partChart').getContext('2d');
+      new Chart(partCtx, {
+        type: 'bar',
+        data: {
+          labels: ['トロンボーン', 'フレンズ枠', 'サックス', 'トランペット', 'ホルン', 'クラリネット', 'パーカッション'],
+          datasets: [{
+            label: '人数（名）',
+            data: [3, 3, 2, 1, 1, 1, 1],
+            backgroundColor: [
+              '#4f46e5', // Indigo
+              '#0ea5e9', // Sky
+              '#8b5cf6', // Violet
+              '#f59e0b', // Amber
+              '#6366f1', // Indigo light
+              '#10b981', // Emerald
+              '#f43f5e'  // Rose
+            ],
+            borderRadius: 8,
+            barThickness: 22
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => ` ${ctx.raw} 名`
+              }
+            }
+          },
+          scales: {
+            y: {
+              beginAtZero: true,
+              ticks: { stepSize: 1, precision: 0 },
+              grid: { color: '#e2e8f0' }
+            },
+            x: {
+              grid: { display: false },
+              ticks: { font: { size: 11, weight: '600' } }
+            }
+          }
+        }
+      });
+
+      // グラフ2：出身・コミュニティ割合（ドーナツグラフ）
+      const commCtx = document.getElementById('communityChart').getContext('2d');
+      new Chart(commCtx, {
+        type: 'doughnut',
+        data: {
+          labels: ['所沢北高 吹奏楽部OB/OG (8名)', '所沢北高OB・友人・取引先 (4名)'],
+          datasets: [{
+            data: [8, 4],
+            backgroundColor: ['#4f46e5', '#0ea5e9'],
+            borderWidth: 2,
+            borderColor: '#ffffff',
+            hoverOffset: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '62%',
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                boxWidth: 12,
+                padding: 12,
+                font: { size: 11, weight: '600' }
+              }
+            },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => {
+                  const pct = Math.round((ctx.raw / 12) * 100);
+                  return ` ${ctx.label}: ${pct}%`;
+                }
+              }
+            }
+          }
+        }
+      });
+
+      // グラフ3：男女比（ドーナツグラフ）
+      const genderCtx = document.getElementById('genderChart').getContext('2d');
+      new Chart(genderCtx, {
+        type: 'doughnut',
+        data: {
+          labels: ['男性メンバー (8名)', '女性メンバー (4名)'],
+          datasets: [{
+            data: [8, 4],
+            backgroundColor: ['#6366f1', '#ec4899'],
+            borderWidth: 2,
+            borderColor: '#ffffff',
+            hoverOffset: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: '62%',
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: {
+                boxWidth: 12,
+                padding: 12,
+                font: { size: 11, weight: '600' }
+              }
+            },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => {
+                  const pct = Math.round((ctx.raw / 12) * 100);
+                  return ` ${ctx.label}: ${pct}%`;
+                }
+              }
+            }
+          }
+        }
+      });
+
+      // 4. チェックリスト初期化
+      renderChecklist();
+    });
+
+    // 準備チェックリストデータ
+    const checklistItems = [
+      { id: 'pgm', text: 'PGMアプリのダウンロード＆セルフチェックイン登録', sub: '当日の受付・精算がスムーズになります' },
+      { id: 'prize', text: '個人賞（〇〇賞）のプレゼントを1つ用意（中身は内緒！）', sub: 'ウケ狙い・名産品・ノベルティなど常識の範囲内でOK' },
+      { id: 'cash', text: '夜の部会費＋景品代「現金 7,000円」の用意', sub: '忘年会代5,000円＋景品代2,000円（会場徴収）' },
+      { id: 'golfgear', text: 'ゴルフクラブ・ボール・防寒着・着替えの準備', sub: '12月末の早朝なので防寒対策をしっかり！' },
+      { id: 'schedule', text: '12/30(水) 朝7:30までに「富貴ゴルフ倶楽部」現地入り確認', sub: '1組目は8:10 OUTスタートです' },
+      { id: 'cancel', text: '万一のキャンセル連絡期限（12月23日まで）の確認', sub: '12/23以降はキャンセル料が発生します' }
+    ];
+
+    function getSavedChecklist() {
+      try {
+        return JSON.parse(localStorage.getItem('tokokita_golf_2026_checks') || '{}');
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function toggleCheck(id) {
+      const saved = getSavedChecklist();
+      saved[id] = !saved[id];
+      try {
+        localStorage.setItem('tokokita_golf_2026_checks', JSON.stringify(saved));
+      } catch (e) {}
+      renderChecklist();
+    }
+
+    function resetChecklist() {
+      try {
+        localStorage.removeItem('tokokita_golf_2026_checks');
+      } catch (e) {}
+      renderChecklist();
+      showToast('チェックリストをリセットしました');
+    }
+
+    function renderChecklist() {
+      const container = document.getElementById('checklist-container');
+      const saved = getSavedChecklist();
+      container.innerHTML = checklistItems.map(item => {
+        const checked = !!saved[item.id];
+        return `
+          <div onclick="toggleCheck('${item.id}')" class="flex items-start gap-3.5 p-4 rounded-2xl border transition cursor-pointer select-none ${checked ? 'bg-emerald-50/60 border-emerald-200' : 'bg-slate-50 hover:bg-slate-100/80 border-slate-200/80'}">
+            <div class="mt-0.5 w-6 h-6 rounded-lg flex items-center justify-center shrink-0 transition ${checked ? 'bg-emerald-600 text-white' : 'bg-white border-2 border-slate-300'}">
+              ${checked ? '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M5 13l4 4L19 7"></path></svg>' : ''}
+            </div>
+            <div class="flex-1">
+              <div class="text-sm font-bold transition ${checked ? 'line-through text-slate-400' : 'text-slate-900'}">
+                ${item.text}
+              </div>
+              <div class="text-xs text-slate-500 mt-0.5">${item.sub}</div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+  </script>
+</body>
+</html>
