@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI・DX業務改善 具体化ミーティング 統合分析レポート（2026.12.17）</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-900">
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+
+    <!-- 1. ヘッダーエリア -->
+    <header class="bg-gradient-to-r from-indigo-800 via-blue-700 to-sky-600 rounded-2xl p-6 sm:p-10 text-white shadow-lg">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-4">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="bg-white/20 backdrop-blur-sm text-white text-xs font-bold px-3 py-1 rounded-full tracking-wider">EXECUTIVE STRATEGY REPORT</span>
+          <span class="bg-emerald-400 text-slate-900 text-xs font-bold px-3 py-1 rounded-full">12/17 新都心オフィス 協議結果</span>
+        </div>
+        <div class="text-sm text-indigo-100 font-medium">
+          開催日：2026年12月17日（木）｜ ミサワホーム 埼玉・群馬支社 × AIFIT株式会社
+        </div>
+      </div>
+
+      <h1 class="text-2xl sm:text-3xl lg:text-4xl font-black tracking-tight mb-4 leading-tight">
+        生成AI業務改善 具体化ミーティング<br class="hidden sm:inline">議論サマリー ＆ 今後の展開指針レポート
+      </h1>
+
+      <p class="text-indigo-100 text-sm sm:text-base leading-relaxed max-w-4xl">
+        11/29の社内ニーズ整理（積算拾い・構造チェック・法規制/天空率チェック）を受け、AIFIT株式会社の久保康大先生・居川野々香様を招いて実施した具体化協議のまとめです。Google環境限定のセキュリティ制約を前提に、「社内リテラシー教育（研修）」「業務効率化のPoC検証（先行試行）」「中長期のシステム開発・本社連携」の3本柱で推進する今後の指針を可視化します。
+      </p>
+
+      <!-- 出席メンバーリスト -->
+      <div class="mt-6 pt-6 border-t border-white/20">
+        <div class="text-xs font-bold text-indigo-200 uppercase tracking-wider mb-3">出席メンバー（計10名）</div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs">
+          <div class="bg-amber-400/20 border border-amber-300/40 rounded-lg px-3 py-2 flex flex-col">
+            <span class="font-bold text-white">久保 康大</span>
+            <span class="text-amber-100 text-[11px]">AIFIT株式会社 代表取締役</span>
+          </div>
+          <div class="bg-amber-400/20 border border-amber-300/40 rounded-lg px-3 py-2 flex flex-col">
+            <span class="font-bold text-white">居川 野々香</span>
+            <span class="text-amber-100 text-[11px]">AIFIT株式会社</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex flex-col">
+            <span class="font-bold">篠原 直樹</span>
+            <span class="text-indigo-200 text-[11px]">埼玉・群馬支社 支社長</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex flex-col">
+            <span class="font-bold">田中 紀彦</span>
+            <span class="text-indigo-200 text-[11px]">営業業務課</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex flex-col">
+            <span class="font-bold">松枝 健太郎</span>
+            <span class="text-indigo-200 text-[11px]">営業業務課</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex flex-col">
+            <span class="font-bold">山田 要</span>
+            <span class="text-indigo-200 text-[11px]">埼玉営業二部 市場開発課</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex flex-col">
+            <span class="font-bold">松本 悠</span>
+            <span class="text-indigo-200 text-[11px]">市場開発部 市場開発三課</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex flex-col">
+            <span class="font-bold">蓮見 将司</span>
+            <span class="text-indigo-200 text-[11px]">埼玉営業設計一課</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex flex-col">
+            <span class="font-bold">加藤 勇作</span>
+            <span class="text-indigo-200 text-[11px]">埼玉営業設計一課</span>
+          </div>
+          <div class="bg-white/10 rounded-lg px-3 py-2 flex flex-col">
+            <span class="font-bold">谷本 亘</span>
+            <span class="text-indigo-200 text-[11px]">埼玉営業設計一課</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- 2. 主要KPIカード（4列グリッド） -->
+    <section aria-label="主要KPIサマリー" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-indigo-600 bg-indigo-50 px-2.5 py-1 rounded-md">最優先の実装戦略</span>
+          </div>
+          <div class="text-3xl font-black text-slate-900 mt-2">3フェーズ推進</div>
+          <p class="text-xs text-slate-500 mt-1 font-medium">即時試行 → 仕組み化PoC → 本格開発</p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600">
+          Google環境内で「今すぐできる業務」から着手し成功体験を醸成
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">3大相談テーマの評価</span>
+          </div>
+          <div class="text-3xl font-black text-slate-900 mt-2">分離アプローチ</div>
+          <p class="text-xs text-slate-500 mt-1 font-medium">AI一次判定と専用ツール/開発の役割分担</p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600">
+          積算・天空率は「本計算」と「前処理/一次判定」を切り分けて攻略
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-md">期待される創出価値</span>
+          </div>
+          <div class="text-3xl font-black text-slate-900 mt-2">営業支援シフト</div>
+          <p class="text-xs text-slate-500 mt-1 font-medium">設計・営業業務課の「単純作業・手戻り」削減</p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600">
+          削減した時間を商談同行・提案精度向上・受注活動へ再配分
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-bold text-rose-600 bg-rose-50 px-2.5 py-1 rounded-md">前提ガバナンス</span>
+          </div>
+          <div class="text-3xl font-black text-slate-900 mt-2">Google内完結</div>
+          <p class="text-xs text-slate-500 mt-1 font-medium">Gemini等 ＋ 閉域処理</p>
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-600">
+          個人情報・顧客図面の外部AI投入厳禁（11/13通達を厳守）
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 詳細分析セクション1：会議の傾向と定量可視化（3カラムグラフ） -->
+    <section class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm space-y-6">
+      <div class="border-b border-slate-100 pb-4">
+        <div class="text-xs font-bold text-indigo-600 uppercase tracking-wider mb-1">STRATEGIC INSIGHTS &amp; VISUALIZATION</div>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">1. 3大テーマの実現性評価と推進アプローチの最適配分</h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          今回の12/17会議では、11/29に現場から挙がった3つの重い課題（①積算拾い、②構造チェック、③天空率・法規制チェック）に対し、AIFIT社（久保先生・居川様）の技術的知見と社内IT制約を突き合わせました。その結果、<strong>「すべてを生成AI単体で解決しようとせず、すぐに着手しやすい『積算拾いの試行』や『一次判定』と、精度保証が必要な『定型プログラム/システム開発』を切り分ける」</strong>という現実的な推進方針が固まりました。
+        </p>
+      </div>
+
+      <!-- グラフ配置エリア（3カラム横並び） -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-2">
+        <!-- 棒グラフ：3大テーマの「一次判定(AI)」vs「本処理(開発)」難易度・期間目安 -->
+        <div class="bg-slate-50/70 rounded-xl p-5 border border-slate-200/60 flex flex-col">
+          <h3 class="text-sm font-bold text-slate-800 mb-1">3大テーマの即時実現性 vs 仕組み化スコア</h3>
+          <p class="text-xs text-slate-500 mb-4">100点満点評価（Google環境内完結を前提とした相対指標）</p>
+          <div class="relative flex-1 min-h-[240px]">
+            <canvas id="feasibilityBarChart"></canvas>
+          </div>
+        </div>
+
+        <!-- ドーナツグラフ：今後の推進リソース配分（方針） -->
+        <div class="bg-slate-50/70 rounded-xl p-5 border border-slate-200/60 flex flex-col">
+          <h3 class="text-sm font-bold text-slate-800 mb-1">今後の展開におけるリソース配分指針</h3>
+          <p class="text-xs text-slate-500 mb-4">支社全体での底上げと重点開発のバランス設計</p>
+          <div class="relative flex-1 min-h-[240px]">
+            <canvas id="resourceDoughnutChart"></canvas>
+          </div>
+        </div>
+
+        <!-- ドーナツグラフ：業務効率化の実装レイヤー構成 -->
+        <div class="bg-slate-50/70 rounded-xl p-5 border border-slate-200/60 flex flex-col">
+          <h3 class="text-sm font-bold text-slate-800 mb-1">課題解決のツール・手法レイヤー比率</h3>
+          <p class="text-xs text-slate-500 mb-4">AI（生成・検索）× DX（自動化・開発）× 人の最終判断</p>
+          <div class="relative flex-1 min-h-[240px]">
+            <canvas id="layerDoughnutChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 詳細分析セクション2：3大相談テーマの整理とAIFIT社フィードバック -->
+    <section class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm space-y-6">
+      <div class="border-b border-slate-100 pb-4">
+        <div class="text-xs font-bold text-indigo-600 uppercase tracking-wider mb-1">TECHNICAL ASSESSMENT</div>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">2. 現場3大テーマの攻略方針（12/17協議の結論）</h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          前回の会議で提示された「積算・構造・法規」の3テーマについて、AIFIT社とのすり合わせを踏まえた具体的なアプローチ・役割分担は以下の通りです。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- テーマ① 積算 -->
+        <div class="rounded-2xl border border-indigo-100 bg-gradient-to-b from-indigo-50/50 to-white p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="bg-indigo-600 text-white text-xs font-bold px-3 py-1 rounded-full">テーマ ①</span>
+              <span class="text-xs font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded">最優先・すぐ着手可</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-3">積算の拾い・数量照合<br><span class="text-sm font-medium text-slate-600">（建具・外周長・面積等）</span></h3>
+            <div class="space-y-3 text-xs text-slate-700 leading-relaxed">
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-slate-900 block mb-1">■ 現状の課題</span>
+                基本設計図面（1/50）と見積書を目視・蛍光ペンで突合。大型物件（800㎡級）で丸1日以上を拘束。
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-indigo-700 block mb-1">■ 今後のアプローチ方針</span>
+                対象図面と正解データを用意しやすく、<strong>即時試行のしやすさが非常に高い領域</strong>。まずは既存図面を用いた「拾い出し」のテストからすぐに取りかかり、精度検証を進めつつ、定常化に向けて<strong>「記号・数量の自動抽出プログラム（DX）」</strong>や<strong>「閉域での買い切りツール開発」</strong>を視野に検討する。
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-indigo-100 text-[11px] text-slate-600">
+            <strong>ポイント：</strong>単価計算の前段「リスト化（拾い）」だけでも効果大。本社・首都圏規模での投資回収も視野に検討。
+          </div>
+        </div>
+
+        <!-- テーマ② 構造チェック -->
+        <div class="rounded-2xl border border-blue-100 bg-gradient-to-b from-blue-50/50 to-white p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full">テーマ ②</span>
+              <span class="text-xs font-bold text-blue-700 bg-blue-50 px-2 py-0.5 rounded">段階的に検証</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-3">初期構造チェック<br><span class="text-sm font-medium text-slate-600">（設計マニュアル参照・一次判定）</span></h3>
+            <div class="space-y-3 text-xs text-slate-700 leading-relaxed">
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-slate-900 block mb-1">■ 現状の課題</span>
+                営業が初期プランを設計へ確認する心理的ハードルと、設計の割り込み業務による生産性低下。
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-blue-700 block mb-1">■ 今後のアプローチ方針</span>
+                個人情報を一切含まない「設計マニュアル」や「過去の赤入れ注意点」をもとに、営業がプラン投入時に<strong>「壁不足・屋根注意点」を一次確認できる仕組み</strong>を検討する。利用するツールや具体的な参照方式は、社内ルール・運用負荷を踏まえて引き続き整理・検証していく。
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-blue-100 text-[11px] text-slate-600">
+            <strong>ポイント：</strong>Google環境内で完結できセキュリティ要件をクリアしやすい。現場の心理的負担軽減に直結。
+          </div>
+        </div>
+
+        <!-- テーマ③ 天空率・法規制 -->
+        <div class="rounded-2xl border border-sky-100 bg-gradient-to-b from-sky-50/50 to-white p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3">
+              <span class="bg-sky-600 text-white text-xs font-bold px-3 py-1 rounded-full">テーマ ③</span>
+              <span class="text-xs font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded">条件判定と本計算を分離</span>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900 mb-3">法規制チェック<br><span class="text-sm font-medium text-slate-600">（天空率・北側斜線・役調等）</span></h3>
+            <div class="space-y-3 text-xs text-slate-700 leading-relaxed">
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-slate-900 block mb-1">■ 現状の課題</span>
+                埼玉エリアは約半数の物件で天空率が絡み、契約直前のアウト判定による大幅手戻りが発生。
+              </div>
+              <div class="bg-white p-3 rounded-lg border border-slate-200/70">
+                <span class="font-bold text-sky-700 block mb-1">■ 今後のアプローチ方針</span>
+                厳密な天空率の立体本計算はAI単体では困難なため、<strong>「適用除外・緩和条件の一次判定」「役所調査（役調）の聞き忘れ防止リスト自動生成」</strong>をAIで先行実装。本計算・最終判断は従来通り設計（専用CAD等）が担う。
+              </div>
+            </div>
+          </div>
+          <div class="mt-4 pt-3 border-t border-sky-100 text-[11px] text-slate-600">
+            <strong>ポイント：</strong>初期段階で「明らかにNGなプラン」を弾くスクリーニングと、役調準備の効率化から成果を出す。
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 詳細分析セクション3：今後の展開指針（ロードマップ＆アクションプラン） -->
+    <section class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-sm space-y-6">
+      <div class="border-b border-slate-100 pb-4">
+        <div class="text-xs font-bold text-indigo-600 uppercase tracking-wider mb-1">STRATEGIC ROADMAP &amp; ACTION PLAN</div>
+        <h2 class="text-xl sm:text-2xl font-bold text-slate-900">3. 今後の展開指針（3ステップ・ロードマップ）とネクストアクション</h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          単発のツール導入に終わらせず、支社全体の生産性を底上げするために、以下の<strong>3段階（短期：啓蒙と即時試行／中期：PoCと業務組込み／長期：本格開発・全社展開）</strong>で推進します。
+        </p>
+      </div>
+
+      <!-- 3ステップ指針カード -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+        <div class="bg-slate-50 border-t-4 border-emerald-500 rounded-xl p-5 shadow-sm">
+          <div class="text-xs font-bold text-emerald-700 mb-1">PHASE 1｜2027年1月〜2月（短期）</div>
+          <h3 class="text-base font-bold text-slate-900 mb-2">スモールスタート ＆ 普及啓蒙</h3>
+          <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside leading-relaxed">
+            <li>Google環境（Gemini等）の安全な使い方ガイド共有</li>
+            <li>「積算拾いの先行試行」「役調リスト生成」「PDF→PPT変換」等の即時成功体験づくり</li>
+            <li>営業・設計・業務課の横断コアメンバーでの定例フィードバック</li>
+          </ul>
+        </div>
+
+        <div class="bg-slate-50 border-t-4 border-indigo-500 rounded-xl p-5 shadow-sm">
+          <div class="text-xs font-bold text-indigo-700 mb-1">PHASE 2｜2027年3月〜5月（中期）</div>
+          <h3 class="text-base font-bold text-slate-900 mb-2">重点テーマのPoC（実証検証）</h3>
+          <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside leading-relaxed">
+            <li>匿名化図面を用いた「積算拾い（建具・外周長）」抽出精度の検証</li>
+            <li>設計マニュアルを参照した「構造一次チェック」の運用方式・現場テスト</li>
+            <li>削減時間・手戻り防止効果の定量測定（ROI算出）</li>
+          </ul>
+        </div>
+
+        <div class="bg-slate-50 border-t-4 border-blue-700 rounded-xl p-5 shadow-sm">
+          <div class="text-xs font-bold text-blue-800 mb-1">PHASE 3｜2027年6月以降（中長期）</div>
+          <h3 class="text-base font-bold text-slate-900 mb-2">仕組み化・本社連携・横展開</h3>
+          <ul class="text-xs text-slate-600 space-y-1.5 list-disc list-inside leading-relaxed">
+            <li>費用対効果に基づく「閉域/買い切り型システム」の開発投資判断</li>
+            <li>本社ITソリューション部へのセキュリティ審査・承認ラインの正式化</li>
+            <li>建設・施工管理部門など他職種への展開・全社好事例化</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- アクションアイテム一覧テーブル -->
+      <div class="overflow-x-auto rounded-xl border border-slate-200">
+        <table class="w-full text-left border-collapse text-xs sm:text-sm">
+          <thead>
+            <tr class="bg-slate-100 text-slate-700 border-b border-slate-200">
+              <th class="py-3 px-4 font-bold w-16 text-center">No.</th>
+              <th class="py-3 px-4 font-bold">具体的アクション・決定タスク</th>
+              <th class="py-3 px-4 font-bold whitespace-nowrap">主担当</th>
+              <th class="py-3 px-4 font-bold whitespace-nowrap">目標時期</th>
+              <th class="py-3 px-4 font-bold whitespace-nowrap text-center">優先度</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 bg-white">
+            <tr class="hover:bg-slate-50/80">
+              <td class="py-3.5 px-4 font-bold text-indigo-600 text-center">01</td>
+              <td class="py-3.5 px-4 text-slate-700">
+                <strong class="text-slate-900 block">検証用データセットの整備（マスキング済）</strong>
+                積算拾い検証用の過去図面（簡易・中級・大型の3物件）および構造一次チェック用のマニュアル抜粋の準備
+              </td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">設計一課<br>（蓮見・加藤・谷本）</td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">年内〜1月上旬</td>
+              <td class="py-3.5 px-4 text-center"><span class="bg-rose-100 text-rose-700 font-bold text-[11px] px-2.5 py-1 rounded-full">最優先</span></td>
+            </tr>
+            <tr class="hover:bg-slate-50/80">
+              <td class="py-3.5 px-4 font-bold text-indigo-600 text-center">02</td>
+              <td class="py-3.5 px-4 text-slate-700">
+                <strong class="text-slate-900 block">Google環境内完結プロトタイプの提示</strong>
+                「積算拾いの抽出テスト」や「役所調査リスト作成」など、Google環境内で検証できるデモ環境・プロンプト作成
+              </td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">AIFIT株式会社<br>（久保様・居川様）</td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">次回定例まで</td>
+              <td class="py-3.5 px-4 text-center"><span class="bg-rose-100 text-rose-700 font-bold text-[11px] px-2.5 py-1 rounded-full">最優先</span></td>
+            </tr>
+            <tr class="hover:bg-slate-50/80">
+              <td class="py-3.5 px-4 font-bold text-indigo-600 text-center">03</td>
+              <td class="py-3.5 px-4 text-slate-700">
+                <strong class="text-slate-900 block">伴走型支援・開発投資の予算／契約形態の整理</strong>
+                単発受託か定期伴走コンサルかを整理し、支社予算および本社ITソリューション部への相談タイミングを調整（相談相手は水谷さんが適任か）
+              </td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">篠原支社長<br>営業業務課（田中・松枝）</td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">2027年1月中</td>
+              <td class="py-3.5 px-4 text-center"><span class="bg-amber-100 text-amber-800 font-bold text-[11px] px-2.5 py-1 rounded-full">高</span></td>
+            </tr>
+            <tr class="hover:bg-slate-50/80">
+              <td class="py-3.5 px-4 font-bold text-indigo-600 text-center">04</td>
+              <td class="py-3.5 px-4 text-slate-700">
+                <strong class="text-slate-900 block">営業×設計 連携パイロット運用の開始</strong>
+                市場開発部門（山田・松本）と設計一課にて、一次チェックツールを実案件（個人情報除去）で試行・評価
+              </td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">山田・松本<br>谷本・蓮見・加藤</td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">2027年2月〜</td>
+              <td class="py-3.5 px-4 text-center"><span class="bg-blue-100 text-blue-700 font-bold text-[11px] px-2.5 py-1 rounded-full">中</span></td>
+            </tr>
+            <tr class="hover:bg-slate-50/80">
+              <td class="py-3.5 px-4 font-bold text-indigo-600 text-center">05</td>
+              <td class="py-3.5 px-4 text-slate-700">
+                <strong class="text-slate-900 block">積算システム導入時の時短効果の試算</strong>
+                積算システムを導入できたら、何人工何時間の時短効率が図れるか？ざっくりとデータを作成する
+              </td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">設計一課<br>（蓮見・加藤・谷本）</td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">2027年1月中</td>
+              <td class="py-3.5 px-4 text-center"><span class="bg-amber-100 text-amber-800 font-bold text-[11px] px-2.5 py-1 rounded-full">高</span></td>
+            </tr>
+            <tr class="hover:bg-slate-50/80">
+              <td class="py-3.5 px-4 font-bold text-indigo-600 text-center">06</td>
+              <td class="py-3.5 px-4 text-slate-700">
+                <strong class="text-slate-900 block">建具リストの抽出・AIFIT様への送付</strong>
+                建具リストを抽出・まとめて、AIFIT様へ送付する
+              </td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">営業業務課<br>（松枝）</td>
+              <td class="py-3.5 px-4 text-slate-600 whitespace-nowrap">年内〜1月上旬</td>
+              <td class="py-3.5 px-4 text-center"><span class="bg-rose-100 text-rose-700 font-bold text-[11px] px-2.5 py-1 rounded-full">最優先</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="text-center text-xs text-slate-400 py-4">
+      Misawa Home Saitama-Gunma Branch × AIFIT Inc. ｜ Specific Strategy Meeting Report (2026.12.17)
+    </footer>
+
+  </div>
+
+  <!-- Chart.js 描画スクリプト -->
+  <script>
+    Chart.defaults.font.family = "'Noto Sans JP', sans-serif";
+    Chart.defaults.color = '#475569';
+
+    // 1. 棒グラフ：3大テーマの即時実現性 vs 仕組み化スコア
+    const feasibilityCtx = document.getElementById('feasibilityBarChart').getContext('2d');
+    new Chart(feasibilityCtx, {
+      type: 'bar',
+      data: {
+        labels: ['① 積算拾い・\n数量照合', '② 構造一次\nチェック', '③ 天空率・\n法規制判定', '（参考）役調\nリスト生成'],
+        datasets: [
+          {
+            label: '即時試行しやすさ（すぐ着手可）',
+            data: [90, 75, 55, 95],
+            backgroundColor: '#10b981',
+            borderRadius: 6,
+            barPercentage: 0.55
+          },
+          {
+            label: '時短・営業支援インパクト',
+            data: [95, 80, 90, 75],
+            backgroundColor: '#4f46e5',
+            borderRadius: 6,
+            barPercentage: 0.55
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { boxWidth: 12, font: { size: 11 } }
+          },
+          tooltip: {
+            callbacks: {
+              label: function(context) {
+                return context.dataset.label + ': ' + context.parsed.y + '点';
+              }
+            }
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            max: 100,
+            title: { display: true, text: '評価スコア (点)', font: { size: 11 } },
+            grid: { color: '#e2e8f0' }
+          },
+          x: {
+            grid: { display: false },
+            ticks: { font: { size: 10 } }
+          }
+        }
+      }
+    });
+
+    // 2. ドーナツグラフ：今後の展開におけるリソース配分指針
+    const resourceCtx = document.getElementById('resourceDoughnutChart').getContext('2d');
+    new Chart(resourceCtx, {
+      type: 'doughnut',
+      data: {
+        labels: [
+          '重点PoC検証（積算・構造・法規）',
+          '支社リテラシー底上げ・啓蒙',
+          'システム開発・IT承認調整',
+          '他部門展開準備（建設等）'
+        ],
+        datasets: [{
+          data: [45, 25, 20, 10],
+          backgroundColor: ['#4f46e5', '#10b981', '#0284c7', '#f59e0b'],
+          borderWidth: 2,
+          borderColor: '#ffffff'
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        cutout: '62%',
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { boxWidth: 12, font: { size: 11 }, padding: 10 }
+          },
+          tooltip: {
+            callbacks: {
+              label: function(context) {
+                return ' ' + context.label + ': ' + context.parsed + '%';
+              }
+            }
+          }
+        }
+      }
+    });
+
+    // 3. ドーナツグラフ：課題解決のツール・手法レイヤー比率
+    const layerCtx = document.getElementById('layerDoughnutChart').getContext('2d');
+    new Chart(layerCtx, {
+      type: 'doughnut',
+      data: {
+        labels: [
+          'AI補助（社内Google環境等）',
+          '定型DX・閉域プログラム開発',
+          '人の最終確認・営業提案シフト'
+        ],
+        datasets: [{
+          data: [35, 35, 30],
+          backgroundColor: ['#38bdf8', '#2563eb', '#64748b'],
+          borderWidth: 2,
+          borderColor: '#ffffff'
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        cutout: '62%',
+        plugins: {
+          legend: {
+            position: 'bottom',
+            labels: { boxWidth: 12, font: { size: 11 }, padding: 10 }
+          },
+          tooltip: {
+            callbacks: {
+              label: function(context) {
+                return ' ' + context.label + ': ' + context.parsed + '%';
+              }
+            }
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
