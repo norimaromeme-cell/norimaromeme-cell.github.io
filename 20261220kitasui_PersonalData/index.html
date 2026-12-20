@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>所沢北吹奏楽団（キタスイ）2026年 団員データダッシュボード</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js & DataLabels Plugin CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0"></script>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-indigo-100 selection:text-indigo-700">
+
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+
+    <!-- 1. ヘッダーエリア -->
+    <header class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-600 via-purple-600 to-blue-600 text-white shadow-xl p-8 md:p-12">
+      <div class="absolute -top-24 -right-24 w-72 h-72 bg-white/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-blue-400/20 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 max-w-3xl space-y-4">
+        <div class="flex flex-wrap gap-2">
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-white/20 backdrop-blur-sm border border-white/25 tracking-wide">
+            2026年12月現在
+          </span>
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-emerald-400/25 backdrop-blur-sm border border-emerald-300/30 tracking-wide">
+            個人情報保護済み（集計データのみ）
+          </span>
+        </div>
+        <h1 class="text-3xl md:text-4xl font-black tracking-tight leading-tight">
+          所沢北吹奏楽団（キタスイ）<br class="hidden sm:block">2026年 団員データダッシュボード
+        </h1>
+        <p class="text-indigo-100 text-sm md:text-base leading-relaxed">
+          2026年12月現在の団員リストから、パート構成・居住エリア・血液型・誕生月・星座・年間の増減を集計したレポートです。
+          今年は新入団員が11名加わり、サウンドも雰囲気も一段とパワーアップした1年をデータで振り返ります。
+        </p>
+      </div>
+    </header>
+
+    <!-- 2. 主要KPIカード -->
+    <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 hover:shadow-md transition-shadow">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">総団員数（2026.12現在）</p>
+        <div class="flex items-baseline gap-2">
+          <span class="text-4xl font-black text-indigo-600">38</span>
+          <span class="text-sm font-bold text-slate-500">名</span>
+        </div>
+        <p class="text-xs text-slate-500 mt-2">別途サポーター <span class="font-bold text-slate-700">2名</span> 在籍（合計40名体制）</p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 hover:shadow-md transition-shadow">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">2026年 新入団員</p>
+        <div class="flex items-baseline gap-2">
+          <span class="text-4xl font-black text-emerald-600">+11</span>
+          <span class="text-sm font-bold text-slate-500">名</span>
+        </div>
+        <p class="text-xs text-slate-500 mt-2">うち再入団 1名（おかえりなさい！）</p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 hover:shadow-md transition-shadow">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">2026年 退団数</p>
+        <div class="flex items-baseline gap-2">
+          <span class="text-4xl font-black text-rose-500">-3</span>
+          <span class="text-sm font-bold text-slate-500">名</span>
+        </div>
+        <p class="text-xs text-slate-500 mt-2">年間純増 <span class="font-bold text-emerald-600">+8名</span> の大幅拡大</p>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 hover:shadow-md transition-shadow">
+        <p class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-1">地元・所沢市民率</p>
+        <div class="flex items-baseline gap-2">
+          <span class="text-4xl font-black text-purple-600">57.9</span>
+          <span class="text-sm font-bold text-slate-500">%</span>
+        </div>
+        <p class="text-xs text-slate-500 mt-2">全団員38名中 <span class="font-bold text-slate-700">22名</span>（埼玉内の66.7%）</p>
+      </div>
+    </section>
+
+    <!-- 3. 詳細分析セクション -->
+
+    <!-- セクション1: 2026年の団員増減 -->
+    <section class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 md:p-8 space-y-6">
+      <div class="border-b border-slate-100 pb-4">
+        <h2 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+          <span class="w-1.5 h-6 bg-indigo-600 rounded-full inline-block"></span>
+          1. 2026年の団員増減（入団・退団の軌跡）
+        </h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          2026年は春（4〜5月）と年末（11〜12月）を中心に新メンバーが続々と加入しました。
+          5月は入団3名・退団1名（純増+2名）となり、演奏会シーズン前後の活気あるムードを数字からも実感できます。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-center">
+        <div class="lg:col-span-2 h-72">
+          <canvas id="turnoverChart"></canvas>
+        </div>
+        <div class="bg-slate-50 rounded-xl p-5 space-y-3 border border-slate-100">
+          <h3 class="text-sm font-bold text-slate-700">2026年 月別トピックス</h3>
+          <ul class="text-xs text-slate-600 space-y-2 leading-relaxed">
+            <li class="flex justify-between border-b border-slate-200/60 pb-1.5"><span><strong>1月</strong> 退団 1名</span><span class="text-rose-500 font-bold">-1</span></li>
+            <li class="flex justify-between border-b border-slate-200/60 pb-1.5"><span><strong>2月</strong> 入団 2名</span><span class="text-emerald-600 font-bold">+2</span></li>
+            <li class="flex justify-between border-b border-slate-200/60 pb-1.5"><span><strong>4月</strong> 入団 1名</span><span class="text-emerald-600 font-bold">+1</span></li>
+            <li class="flex justify-between border-b border-slate-200/60 pb-1.5"><span><strong>5月</strong> 入団 3名・退団 1名</span><span class="text-emerald-600 font-bold">+2</span></li>
+            <li class="flex justify-between border-b border-slate-200/60 pb-1.5"><span><strong>7月</strong> 入団 1名</span><span class="text-emerald-600 font-bold">+1</span></li>
+            <li class="flex justify-between border-b border-slate-200/60 pb-1.5"><span><strong>8月</strong> 退団 1名</span><span class="text-rose-500 font-bold">-1</span></li>
+            <li class="flex justify-between border-b border-slate-200/60 pb-1.5"><span><strong>10月</strong> 入団 1名</span><span class="text-emerald-600 font-bold">+1</span></li>
+            <li class="flex justify-between border-b border-slate-200/60 pb-1.5"><span><strong>11月</strong> 再入団 1名</span><span class="text-emerald-600 font-bold">+1</span></li>
+            <li class="flex justify-between"><span><strong>12月</strong> 入団 2名</span><span class="text-emerald-600 font-bold">+2</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション2: パート構成 -->
+    <section class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 md:p-8 space-y-6">
+      <div class="border-b border-slate-100 pb-4">
+        <h2 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+          <span class="w-1.5 h-6 bg-blue-600 rounded-full inline-block"></span>
+          2. パート別編成バランス（計40名：団員38・サポーター2）
+        </h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          最多パートは<strong>Sax（6名）</strong>、次いで<strong>Clarinet（5名）</strong>と<strong>Horn（5名）</strong>。
+          Hornが5名揃っているのは市民吹奏楽団としてとても頼もしく、中低音から高音まで厚みのあるシンフォニックな編成になっています。
+        </p>
+      </div>
+
+      <div class="h-96">
+        <canvas id="partChart"></canvas>
+      </div>
+    </section>
+
+    <!-- セクション3: 居住エリア & 血液型 -->
+    <section class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 md:p-8 space-y-6">
+      <div class="border-b border-slate-100 pb-4">
+        <h2 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+          <span class="w-1.5 h-6 bg-emerald-600 rounded-full inline-block"></span>
+          3. 居住エリア & 血液型バランス
+        </h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          全38団員のうち<strong>埼玉県在住が33名（86.8%）</strong>と圧倒的多数を占め、そのうち<strong>所沢市が22名</strong>と地元密着型の楽団であることがわかります。
+          血液型（母数36名）はA型（44.4%）・B型（27.8%）・O型（25.0%）の順で、AB型はなんと<strong>レアな1名（2.8%）</strong>のみという結果でした！
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <!-- 都道府県別 -->
+        <div class="bg-slate-50/70 rounded-xl p-5 border border-slate-100">
+          <h3 class="text-sm font-bold text-slate-700 mb-3 text-center">都道府県別（計38名）</h3>
+          <div class="h-64">
+            <canvas id="prefChart"></canvas>
+          </div>
+        </div>
+
+        <!-- 埼玉県内訳 -->
+        <div class="bg-slate-50/70 rounded-xl p-5 border border-slate-100">
+          <h3 class="text-sm font-bold text-slate-700 mb-3 text-center">埼玉県 市区町村内訳（計33名）</h3>
+          <div class="h-64">
+            <canvas id="cityChart"></canvas>
+          </div>
+        </div>
+
+        <!-- 血液型別 -->
+        <div class="bg-slate-50/70 rounded-xl p-5 border border-slate-100">
+          <h3 class="text-sm font-bold text-slate-700 mb-3 text-center">血液型バランス（母数36名）</h3>
+          <div class="h-64">
+            <canvas id="bloodChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- セクション4: 誕生月 & 星座 -->
+    <section class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 md:p-8 space-y-6">
+      <div class="border-b border-slate-100 pb-4">
+        <h2 class="text-xl font-bold text-slate-800 flex items-center gap-2">
+          <span class="w-1.5 h-6 bg-purple-600 rounded-full inline-block"></span>
+          4. 誕生月 & 星座バランス
+        </h2>
+        <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+          団員の中で最も多い星座は<strong>「蠍座（7名）」</strong>、次いで<strong>「山羊座（6名）」「双子座（5名）」</strong>。
+          誕生月別に見ると秋〜冬（9月〜12月）に誕生日を迎える団員が多く、年末のコンサートシーズンはお祝いラッシュです。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <div>
+          <h3 class="text-sm font-bold text-slate-700 mb-3 text-center">星座別 人数分布</h3>
+          <div class="h-80">
+            <canvas id="zodiacChart"></canvas>
+          </div>
+        </div>
+        <div>
+          <h3 class="text-sm font-bold text-slate-700 mb-3 text-center">誕生月別 人数分布</h3>
+          <div class="h-80">
+            <canvas id="birthMonthChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- フッター -->
+    <footer class="text-center text-xs text-slate-400 py-4">
+      © 2026 所沢北吹奏楽団（キタスイ） 内部共有用データダッシュボード
+    </footer>
+
+  </div>
+
+  <!-- Chart.js 描画スクリプト -->
+  <script>
+    // DataLabelsプラグインを全グラフで有効化
+    Chart.register(ChartDataLabels);
+
+    // 1. 2026年 月別 入団・退団グラフ（5月退団1名追加・合計-3名）
+    new Chart(document.getElementById('turnoverChart'), {
+      type: 'bar',
+      data: {
+        labels: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
+        datasets: [
+          {
+            label: '入団（再入団含む）',
+            data: [0, 2, 0, 1, 3, 0, 1, 0, 0, 1, 1, 2],
+            backgroundColor: 'rgba(16, 185, 129, 0.85)',
+            borderRadius: 6
+          },
+          {
+            label: '退団',
+            data: [-1, 0, 0, 0, -1, 0, 0, -1, 0, 0, 0, 0],
+            backgroundColor: 'rgba(244, 63, 94, 0.85)',
+            borderRadius: 6
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'top' },
+          datalabels: {
+            color: '#1e293b',
+            font: { weight: 'bold', size: 11 },
+            formatter: (value) => value === 0 ? '' : (value > 0 ? '+' + value : value),
+            anchor: (ctx) => ctx.dataset.data[ctx.dataIndex] >= 0 ? 'end' : 'start',
+            align: (ctx) => ctx.dataset.data[ctx.dataIndex] >= 0 ? 'top' : 'bottom'
+          }
+        },
+        scales: {
+          x: { stacked: true, grid: { display: false } },
+          y: {
+            stacked: true,
+            suggestedMin: -2,
+            suggestedMax: 4,
+            ticks: { stepSize: 1 }
+          }
+        }
+      }
+    });
+
+    // 2. パート別グラフ（実データ・計40名）
+    new Chart(document.getElementById('partChart'), {
+      type: 'bar',
+      data: {
+        labels: [
+          'Conductor', 'Flute', 'Clarinet\n(Bass Cl)', 'Sax',
+          'Trumpet', 'Horn', 'Trombone', 'Euph',
+          'Tuba', 'S.Bass', 'Percussion', 'Supporter'
+        ],
+        datasets: [{
+          label: '人数',
+          data: [1, 4, 5, 6, 4, 5, 3, 4, 2, 1, 3, 2],
+          backgroundColor: [
+            '#64748b', '#06b6d4', '#0ea5e9', '#3b82f6',
+            '#6366f1', '#8b5cf6', '#a855f7', '#d946ef',
+            '#ec4899', '#f43f5e', '#f59e0b', '#10b981'
+          ],
+          borderRadius: 6
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: { padding: { top: 24 } },
+        plugins: {
+          legend: { display: false },
+          datalabels: {
+            color: '#1e293b',
+            font: { weight: 'bold', size: 12 },
+            anchor: 'end',
+            align: 'top',
+            formatter: (v) => v + '名'
+          }
+        },
+        scales: {
+          x: { grid: { display: false } },
+          y: { beginAtZero: true, max: 7, ticks: { stepSize: 1 } }
+        }
+      }
+    });
+
+    // 3. 都道府県別（実データ・計38名）
+    new Chart(document.getElementById('prefChart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['埼玉県', '東京都', 'その他'],
+        datasets: [{
+          data: [33, 4, 1],
+          backgroundColor: ['#4f46e5', '#06b6d4', '#cbd5e1'],
+          borderWidth: 2,
+          borderColor: '#ffffff'
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'bottom' },
+          datalabels: {
+            color: '#ffffff',
+            font: { weight: 'bold', size: 11 },
+            formatter: (value, ctx) => {
+              const total = ctx.chart.data.datasets[0].data.reduce((a, b) => a + b, 0);
+              const pct = ((value / total) * 100).toFixed(1);
+              return value >= 3 ? `${value}名\n(${pct}%)` : value;
+            }
+          }
+        }
+      }
+    });
+
+    // 4. 埼玉県内訳（実データ・計33名）
+    new Chart(document.getElementById('cityChart'), {
+      type: 'bar',
+      data: {
+        labels: ['所沢市', '入間市', '飯能市', '川越市', '狭山市', '鶴ヶ島市', '富士見市', '志木市', '新座市'],
+        datasets: [{
+          label: '人数',
+          data: [22, 3, 2, 1, 1, 1, 1, 1, 1],
+          backgroundColor: [
+            '#4f46e5', '#6366f1', '#818cf8',
+            '#94a3b8', '#94a3b8', '#94a3b8', '#94a3b8', '#94a3b8', '#94a3b8'
+          ],
+          borderRadius: 5
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: { padding: { right: 28 } },
+        plugins: {
+          legend: { display: false },
+          datalabels: {
+            color: '#1e293b',
+            font: { weight: 'bold', size: 11 },
+            anchor: 'end',
+            align: 'right',
+            formatter: (v) => v + '名'
+          }
+        },
+        scales: {
+          x: { beginAtZero: true, max: 26, ticks: { stepSize: 5 } },
+          y: { grid: { display: false } }
+        }
+      }
+    });
+
+    // 5. 血液型別（実データ・母数36名）
+    new Chart(document.getElementById('bloodChart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['A型', 'B型', 'O型', 'AB型'],
+        datasets: [{
+          data: [16, 10, 9, 1],
+          backgroundColor: ['#3b82f6', '#10b981', '#f59e0b', '#ec4899'],
+          borderWidth: 2,
+          borderColor: '#ffffff'
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'bottom' },
+          datalabels: {
+            color: '#ffffff',
+            font: { weight: 'bold', size: 11 },
+            formatter: (value, ctx) => {
+              const total = ctx.chart.data.datasets[0].data.reduce((a, b) => a + b, 0);
+              const pct = ((value / total) * 100).toFixed(1);
+              return value >= 2 ? `${value}名\n(${pct}%)` : `${value}`;
+            }
+          }
+        }
+      }
+    });
+
+    // 6. 星座別グラフ
+    new Chart(document.getElementById('zodiacChart'), {
+      type: 'bar',
+      data: {
+        labels: ['蠍座', '山羊座', '双子座', '射手座', '水瓶座', '魚座', '乙女座', '牡羊座', '牡牛座', '蟹座'],
+        datasets: [{
+          label: '人数',
+          data: [7, 6, 5, 4, 3, 3, 3, 2, 1, 1],
+          backgroundColor: [
+            '#7c3aed', '#6d28d9', '#4f46e5', '#4338ca',
+            '#2563eb', '#3b82f6', '#06b6d4', '#14b8a6', '#10b981', '#84cc16'
+          ],
+          borderRadius: 6
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: { padding: { right: 28 } },
+        plugins: {
+          legend: { display: false },
+          datalabels: {
+            color: '#1e293b',
+            font: { weight: 'bold', size: 11 },
+            anchor: 'end',
+            align: 'right',
+            formatter: (v) => v + '名'
+          }
+        },
+        scales: {
+          x: { beginAtZero: true, max: 8, ticks: { stepSize: 1 } },
+          y: { grid: { display: false } }
+        }
+      }
+    });
+
+    // 7. 誕生月別グラフ
+    new Chart(document.getElementById('birthMonthChart'), {
+      type: 'bar',
+      data: {
+        labels: ['1月', '2月', '3月', '4月', '5月', '6月', '7月', '8月', '9月', '10月', '11月', '12月'],
+        datasets: [{
+          label: '人数',
+          data: [3, 2, 3, 2, 4, 2, 2, 2, 5, 5, 5, 4],
+          backgroundColor: 'rgba(99, 102, 241, 0.85)',
+          borderRadius: 6
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        layout: { padding: { top: 20 } },
+        plugins: {
+          legend: { display: false },
+          datalabels: {
+            color: '#1e293b',
+            font: { weight: 'bold', size: 11 },
+            anchor: 'end',
+            align: 'top',
+            formatter: (v) => v
+          }
+        },
+        scales: {
+          x: { grid: { display: false } },
+          y: { beginAtZero: true, max: 6, ticks: { stepSize: 1 } }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
