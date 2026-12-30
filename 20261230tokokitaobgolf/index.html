@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>所沢北高吹奏楽部OB（+その友達）ゴルフコンペ 2026 結果レポート</title>
+  <!-- Google Fonts: Inter & Noto Sans JP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', '"Noto Sans JP"', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', 'Noto Sans JP', sans-serif;
+    }
+    .sort-icon {
+      display: inline-block;
+      margin-left: 4px;
+      font-size: 0.7rem;
+      opacity: 0.45;
+    }
+    th.sort-active .sort-icon {
+      opacity: 1;
+      color: #4f46e5;
+    }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- 1. ヘッダーエリア -->
+  <header class="bg-gradient-to-r from-indigo-700 via-purple-600 to-blue-600 text-white shadow-lg">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 md:py-12">
+      <div class="flex flex-wrap gap-2 mb-4">
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-white/20 backdrop-blur-sm border border-white/25">
+          公式結果レポート
+        </span>
+        <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-white/20 backdrop-blur-sm border border-white/25">
+          2026年12月30日 富貴ゴルフ倶楽部
+        </span>
+      </div>
+      <h1 class="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight leading-tight">
+        所沢北高吹奏楽部OB（+その友達）ゴルフコンペ 2026
+      </h1>
+      <p class="mt-3 text-sm sm:text-base text-indigo-100 max-w-3xl leading-relaxed">
+        2026年の締めくくりとして開催されたコンペ（全3組12名・青天井ペリア方式＆チーム戦・オネストジョン特別ルール）の総合結果ダッシュボードです。
+      </p>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+
+    <!-- 2. 主要KPIカード（4列グリッド） -->
+    <section aria-label="主要KPI">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <!-- 優勝（ネット） -->
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-6 shadow-sm hover:shadow-md transition-shadow">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold text-indigo-600 uppercase tracking-wider">優勝（ネット）</span>
+            <span class="p-2 rounded-xl bg-indigo-50 text-indigo-600">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8 21h8m-4-4v4m-5-9a5 5 0 01-5-5V5h4m10 7a5 5 0 005-5V5h-4M6 5h12v4a6 6 0 11-12 0V5z"/>
+              </svg>
+            </span>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">滝本 剛</div>
+          <p class="mt-2 text-xs text-slate-500">NET 70.4 / GROSS 116 / HDCP 45.6</p>
+        </div>
+
+        <!-- ベストグロス -->
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-6 shadow-sm hover:shadow-md transition-shadow">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold text-purple-600 uppercase tracking-wider">ベストグロス</span>
+            <span class="p-2 rounded-xl bg-purple-50 text-purple-600">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"/>
+              </svg>
+            </span>
+          </div>
+          <div class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">104</div>
+          <p class="mt-2 text-xs text-slate-500">田中 紀彦さん・有薗 直美さん</p>
+        </div>
+
+        <!-- チーム戦優勝 -->
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-6 shadow-sm hover:shadow-md transition-shadow">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold text-teal-600 uppercase tracking-wider">チーム戦優勝</span>
+            <span class="p-2 rounded-xl bg-teal-50 text-teal-600">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656 1.283-.356 1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+            </span>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">2チーム</div>
+          <p class="mt-2 text-xs text-slate-500">合計 448打（田中・関根・木原一・保坂）</p>
+        </div>
+
+        <!-- オネストジョン1位 -->
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-6 shadow-sm hover:shadow-md transition-shadow">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-semibold text-blue-600 uppercase tracking-wider">オネストジョン1位</span>
+            <span class="p-2 rounded-xl bg-blue-50 text-blue-600">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </span>
+          </div>
+          <div class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">有薗 直美</div>
+          <p class="mt-2 text-xs text-slate-500">自己申告105 / 結果104 / 差1</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. フォトギャラリー（ページを開いた瞬間に自動表示・拡大モーダル対応） -->
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2">
+        <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+          <span class="w-1.5 h-6 rounded-full bg-indigo-500 inline-block"></span>
+          フォトギャラリー
+        </h2>
+        <p class="text-xs text-slate-500">
+          写真をクリックすると拡大表示されます（Escキー・背景クリック・×ボタンで閉じられます）
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5" id="photoGallery">
+        <figure class="group bg-white rounded-2xl border border-slate-200/70 shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-all" data-src="IMG20261230075305.jpg" data-caption="集合写真①（スタート前）">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
+            <img src="IMG20261230075305.jpg" alt="集合写真①（スタート前）" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=IMG20261230075305.jpg';">
+          </div>
+          <figcaption class="px-4 py-3 text-sm font-medium text-slate-700 flex items-center justify-between">
+            <span>集合写真①（スタート前）</span>
+            <span class="text-xs text-indigo-500 font-semibold opacity-0 group-hover:opacity-100 transition-opacity">拡大</span>
+          </figcaption>
+        </figure>
+
+        <figure class="group bg-white rounded-2xl border border-slate-200/70 shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-all" data-src="IMG20261230075310.jpg" data-caption="集合写真②（青空の下で）">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
+            <img src="IMG20261230075310.jpg" alt="集合写真②（青空の下で）" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=IMG20261230075310.jpg';">
+          </div>
+          <figcaption class="px-4 py-3 text-sm font-medium text-slate-700 flex items-center justify-between">
+            <span>集合写真②（青空の下で）</span>
+            <span class="text-xs text-indigo-500 font-semibold opacity-0 group-hover:opacity-100 transition-opacity">拡大</span>
+          </figcaption>
+        </figure>
+
+        <figure class="group bg-white rounded-2xl border border-slate-200/70 shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-all" data-src="IMG20261230081759.jpg" data-caption="ティーイングエリア①">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
+            <img src="IMG20261230081759.jpg" alt="ティーイングエリア①" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=IMG20261230081759.jpg';">
+          </div>
+          <figcaption class="px-4 py-3 text-sm font-medium text-slate-700 flex items-center justify-between">
+            <span>ティーイングエリア①</span>
+            <span class="text-xs text-indigo-500 font-semibold opacity-0 group-hover:opacity-100 transition-opacity">拡大</span>
+          </figcaption>
+        </figure>
+
+        <figure class="group bg-white rounded-2xl border border-slate-200/70 shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-all" data-src="IMG20261230081815.jpg" data-caption="豪快なティーショット">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
+            <img src="IMG20261230081815.jpg" alt="豪快なティーショット" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=IMG20261230081815.jpg';">
+          </div>
+          <figcaption class="px-4 py-3 text-sm font-medium text-slate-700 flex items-center justify-between">
+            <span>豪快なティーショット</span>
+            <span class="text-xs text-indigo-500 font-semibold opacity-0 group-hover:opacity-100 transition-opacity">拡大</span>
+          </figcaption>
+        </figure>
+
+        <figure class="group bg-white rounded-2xl border border-slate-200/70 shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-all" data-src="IMG20261230082127.jpg" data-caption="コース風景（鉄塔を望む）">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
+            <img src="IMG20261230082127.jpg" alt="コース風景（鉄塔を望む）" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=IMG20261230082127.jpg';">
+          </div>
+          <figcaption class="px-4 py-3 text-sm font-medium text-slate-700 flex items-center justify-between">
+            <span>コース風景（鉄塔を望む）</span>
+            <span class="text-xs text-indigo-500 font-semibold opacity-0 group-hover:opacity-100 transition-opacity">拡大</span>
+          </figcaption>
+        </figure>
+
+        <figure class="group bg-white rounded-2xl border border-slate-200/70 shadow-sm overflow-hidden cursor-pointer hover:shadow-md transition-all" data-src="IMG20261230083147.jpg" data-caption="ナイススイング！">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
+            <img src="IMG20261230083147.jpg" alt="ナイススイング！" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=IMG20261230083147.jpg';">
+          </div>
+          <figcaption class="px-4 py-3 text-sm font-medium text-slate-700 flex items-center justify-between">
+            <span>ナイススイング！</span>
+            <span class="text-xs text-indigo-500 font-semibold opacity-0 group-hover:opacity-100 transition-opacity">拡大</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 4. グラフ分析セクション（Chart.js） -->
+    <section class="space-y-4">
+      <div>
+        <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+          <span class="w-1.5 h-6 rounded-full bg-purple-600 inline-block"></span>
+          グラフ分析セクション
+        </h2>
+        <p class="mt-2 text-sm text-slate-600 leading-relaxed bg-white rounded-2xl border border-slate-200/70 p-4 shadow-sm">
+          青天井ペリア方式（上限なし）により、滝本剛さんがネット70.4で優勝。
+          前半（OUT）平均<strong>58.75打</strong>に対して後半（IN）平均は<strong>56.83打</strong>と約2打改善し、チーム戦では全員が安定したスコアでまとめた<strong>2チーム（合計448打）</strong>が頂点に立ちました。
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- ① 全12名のグロス vs ネット比較 -->
+        <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200/70 p-6 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-base font-bold text-slate-800">① 全12名のグロス vs ネット比較</h3>
+            <span class="text-xs font-medium text-slate-500">順位順</span>
+          </div>
+          <div class="relative h-80 w-full">
+            <canvas id="scoreCompareChart"></canvas>
+          </div>
+        </div>
+
+        <!-- ② OUT / IN 平均スコア比較 -->
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-6 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-base font-bold text-slate-800">② OUT / IN 平均スコア比較</h3>
+            <span class="text-xs font-medium text-slate-500">全体平均（12名）</span>
+          </div>
+          <div class="relative h-64 w-full">
+            <canvas id="outInAvgChart"></canvas>
+          </div>
+        </div>
+
+        <!-- ③ 参加メンバー男女比 -->
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-6 shadow-sm flex flex-col">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-base font-bold text-slate-800">③ 参加メンバー男女比</h3>
+            <span class="text-xs font-medium text-slate-500">計12名</span>
+          </div>
+          <div class="relative h-56 w-full flex-1 flex items-center justify-center">
+            <canvas id="genderChart"></canvas>
+          </div>
+          <div class="mt-4 pt-3 border-t border-slate-100 flex justify-center gap-6 text-sm">
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-indigo-500 inline-block"></span>
+              <span class="text-slate-600">男性: <strong class="text-slate-900">8名</strong></span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-teal-400 inline-block"></span>
+              <span class="text-slate-600">女性: <strong class="text-slate-900">4名</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- ④ チーム戦合計スコア比較 -->
+        <div class="lg:col-span-2 bg-white rounded-2xl border border-slate-200/70 p-6 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="text-base font-bold text-slate-800">④ チーム戦合計スコア比較</h3>
+            <span class="text-xs font-medium text-teal-600 bg-teal-50 px-2.5 py-1 rounded-full">少ない方が上位</span>
+          </div>
+          <div class="relative h-64 w-full">
+            <canvas id="teamScoreChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 特別賞・各賞カード -->
+    <section class="space-y-4">
+      <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+        <span class="w-1.5 h-6 rounded-full bg-teal-500 inline-block"></span>
+        特別賞・各賞
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-5 shadow-sm">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 mb-2">ドラコン</span>
+          <h3 class="text-sm font-bold text-slate-500">No.8 ホール</h3>
+          <p class="mt-1 text-lg font-extrabold text-slate-900">天野 薫さん</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-5 shadow-sm">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-indigo-50 text-indigo-700 mb-2">ドラコン</span>
+          <h3 class="text-sm font-bold text-slate-500">No.15 ホール</h3>
+          <p class="mt-1 text-lg font-extrabold text-slate-900">有薗 直美さん</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-5 shadow-sm">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 mb-2">ニアピン</span>
+          <h3 class="text-sm font-bold text-slate-500">No.3 ホール</h3>
+          <p class="mt-1 text-lg font-extrabold text-slate-900">田中 紀彦さん</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-5 shadow-sm">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 mb-2">ニアピン</span>
+          <h3 class="text-sm font-bold text-slate-500">No.13 ホール</h3>
+          <p class="mt-1 text-lg font-extrabold text-slate-900">滝本 剛さん</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-5 shadow-sm">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-50 text-teal-700 mb-2">大波賞（OUT-IN差最大）</span>
+          <h3 class="text-sm font-bold text-slate-500">差 8</h3>
+          <p class="mt-1 text-lg font-extrabold text-slate-900">保坂 麻里さん</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-5 shadow-sm">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-teal-50 text-teal-700 mb-2">小波・さざ波賞（差最小）</span>
+          <h3 class="text-sm font-bold text-slate-500">差 0</h3>
+          <p class="mt-1 text-lg font-extrabold text-slate-900">井手 誠さん</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-5 shadow-sm">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-purple-50 text-purple-700 mb-2">オネストジョン優勝</span>
+          <h3 class="text-sm font-bold text-slate-500">差 1</h3>
+          <p class="mt-1 text-lg font-extrabold text-slate-900">有薗 直美さん</p>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200/70 p-5 shadow-sm">
+          <span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-semibold bg-purple-50 text-purple-700 mb-2">ベストグロス</span>
+          <h3 class="text-sm font-bold text-slate-500">スコア 104</h3>
+          <p class="mt-1 text-lg font-extrabold text-slate-900">有薗 直美さん・田中 紀彦さん</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 全選手スコア詳細テーブル -->
+    <section class="space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+        <h2 class="text-xl font-bold text-slate-900 flex items-center gap-2">
+          <span class="w-1.5 h-6 rounded-full bg-blue-600 inline-block"></span>
+          全選手スコア詳細テーブル
+        </h2>
+        <div class="flex flex-wrap items-center gap-2">
+          <input
+            id="searchInput"
+            type="text"
+            placeholder="氏名で検索..."
+            class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-sm text-slate-800 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500 w-44 sm:w-52"
+          >
+          <select
+            id="teamFilter"
+            class="px-3.5 py-2 rounded-xl border border-slate-200 bg-white text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500/40 focus:border-indigo-500"
+          >
+            <option value="all">全チーム</option>
+            <option value="1チーム">1チーム</option>
+            <option value="2チーム">2チーム</option>
+            <option value="3チーム">3チーム</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-2xl border border-slate-200/70 shadow-sm overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm text-left border-collapse" id="scoreTable">
+            <thead class="bg-slate-50 border-b border-slate-200 text-slate-600 font-semibold select-none">
+              <tr>
+                <th class="py-3.5 px-4 cursor-pointer hover:bg-slate-100 whitespace-nowrap sort-active" data-key="rank">順位<span class="sort-icon">▲</span></th>
+                <th class="py-3.5 px-4 cursor-pointer hover:bg-slate-100 whitespace-nowrap" data-key="name">氏名<span class="sort-icon">⇅</span></th>
+                <th class="py-3.5 px-4 cursor-pointer hover:bg-slate-100 whitespace-nowrap" data-key="team">チーム<span class="sort-icon">⇅</span></th>
+                <th class="py-3.5 px-3 text-center cursor-pointer hover:bg-slate-100 whitespace-nowrap" data-key="gender">性別<span class="sort-icon">⇅</span></th>
+                <th class="py-3.5 px-3 text-right cursor-pointer hover:bg-slate-100 whitespace-nowrap" data-key="out">OUT<span class="sort-icon">⇅</span></th>
+                <th class="py-3.5 px-3 text-right cursor-pointer hover:bg-slate-100 whitespace-nowrap" data-key="in">IN<span class="sort-icon">⇅</span></th>
+                <th class="py-3.5 px-3 text-right cursor-pointer hover:bg-slate-100 whitespace-nowrap" data-key="gross">GROSS<span class="sort-icon">⇅</span></th>
+                <th class="py-3.5 px-3 text-right cursor-pointer hover:bg-slate-100 whitespace-nowrap" data-key="hdcp">HDCP<span class="sort-icon">⇅</span></th>
+                <th class="py-3.5 px-4 text-right cursor-pointer hover:bg-slate-100 whitespace-nowrap text-indigo-700" data-key="net">NET<span class="sort-icon">⇅</span></th>
+                <th class="py-3.5 px-3 text-right cursor-pointer hover:bg-slate-100 whitespace-nowrap" data-key="declared">申告<span class="sort-icon">⇅</span></th>
+                <th class="py-3.5 px-4 text-right cursor-pointer hover:bg-slate-100 whitespace-nowrap" data-key="honestDiff">オネスト差<span class="sort-icon">⇅</span></th>
+                <th class="py-3.5 px-3 text-right cursor-pointer hover:bg-slate-100 whitespace-nowrap" data-key="wave">波<span class="sort-icon">⇅</span></th>
+              </tr>
+            </thead>
+            <tbody id="scoreTableBody" class="divide-y divide-slate-100">
+              <!-- JSで動的描画 -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ライトボックス（拡大モーダル） -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/85 backdrop-blur-sm p-4" role="dialog" aria-modal="true" aria-label="画像拡大表示">
+    <button id="lightboxClose" type="button" class="absolute top-4 right-4 sm:top-6 sm:right-6 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white text-2xl leading-none flex items-center justify-center transition-colors" aria-label="閉じる">
+      &times;
+    </button>
+    <div class="max-w-4xl w-full flex flex-col items-center">
+      <img id="lightboxImg" src="" alt="" class="max-h-[80vh] w-auto rounded-2xl shadow-2xl border border-white/10" onerror="this.onerror=null;this.src='https://placehold.co/800x600/e2e8f0/475569?text=Image+Not+Found';">
+      <p id="lightboxCaption" class="mt-3 text-sm sm:text-base font-medium text-white/90"></p>
+    </div>
+  </div>
+
+  <!-- フッター -->
+  <footer class="bg-white border-t border-slate-200 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 text-center text-xs sm:text-sm text-slate-500">
+      所沢北高吹奏楽部OB（+その友達）ゴルフコンペ＆忘年会 2026実行委員会 / 幹事：天野 薫・田中 紀彦
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // データ定義（全12名）
+    // =========================================================================
+    const players = [
+      { rank: 1,  name: '滝本 剛',   team: '3チーム', gender: '男', out: 61, in: 55, gross: 116, hdcp: 45.6, net: 70.4, declared: 98,  honestDiff: 36, honestRank: 12, wave: 6 },
+      { rank: 2,  name: '井手 誠',   team: '3チーム', gender: '男', out: 58, in: 58, gross: 116, hdcp: 40.8, net: 75.2, declared: 100, honestDiff: 32, honestRank: 11, wave: 0 },
+      { rank: 3,  name: '田中 紀彦', team: '2チーム', gender: '男', out: 53, in: 51, gross: 104, hdcp: 26.4, net: 77.6, declared: 99,  honestDiff: 10, honestRank: 5,  wave: 2 },
+      { rank: 4,  name: '有薗 直美', team: '1チーム', gender: '女', out: 50, in: 54, gross: 104, hdcp: 26.4, net: 77.6, declared: 105, honestDiff: 1,  honestRank: 1,  wave: 4 },
+      { rank: 5,  name: '木原 一',   team: '2チーム', gender: '男', out: 55, in: 54, gross: 109, hdcp: 28.8, net: 80.2, declared: 110, honestDiff: 1,  honestRank: 2,  wave: 1 },
+      { rank: 6,  name: '木原 智美', team: '3チーム', gender: '女', out: 60, in: 59, gross: 119, hdcp: 38.4, net: 80.6, declared: 115, honestDiff: 8,  honestRank: 4,  wave: 1 },
+      { rank: 7,  name: '目野 英郷', team: '1チーム', gender: '男', out: 58, in: 59, gross: 117, hdcp: 36.0, net: 81.0, declared: 110, honestDiff: 14, honestRank: 7,  wave: 1 },
+      { rank: 8,  name: '見澤 孝之', team: '1チーム', gender: '男', out: 56, in: 54, gross: 110, hdcp: 28.8, net: 81.2, declared: 105, honestDiff: 10, honestRank: 6,  wave: 2 },
+      { rank: 9,  name: '天野 薫',   team: '3チーム', gender: '男', out: 55, in: 52, gross: 107, hdcp: 24.0, net: 83.0, declared: 99,  honestDiff: 16, honestRank: 8,  wave: 3 },
+      { rank: 10, name: '宇野 希望', team: '1チーム', gender: '女', out: 75, in: 78, gross: 153, hdcp: 69.6, net: 83.4, declared: 150, honestDiff: 6,  honestRank: 3,  wave: 3 },
+      { rank: 11, name: '保坂 麻里', team: '2チーム', gender: '女', out: 63, in: 55, gross: 118, hdcp: 28.8, net: 89.2, declared: 110, honestDiff: 16, honestRank: 9,  wave: 8 },
+      { rank: 12, name: '関根 隆',   team: '2チーム', gender: '男', out: 61, in: 56, gross: 117, hdcp: 24.0, net: 93.0, declared: 108, honestDiff: 18, honestRank: 10, wave: 5 }
+    ];
+
+    Chart.defaults.font.family = '"Inter", "Noto Sans JP", sans-serif';
+    Chart.defaults.color = '#475569';
+
+    // ① グロス vs ネット比較棒グラフ
+    new Chart(document.getElementById('scoreCompareChart'), {
+      type: 'bar',
+      data: {
+        labels: players.map(p => p.name),
+        datasets: [
+          {
+            label: 'NET（ネット）',
+            data: players.map(p => p.net),
+            backgroundColor: '#4f46e5',
+            borderRadius: 6,
+            barPercentage: 0.85,
+            categoryPercentage: 0.72
+          },
+          {
+            label: 'GROSS（グロス）',
+            data: players.map(p => p.gross),
+            backgroundColor: '#38bdf8',
+            borderRadius: 6,
+            barPercentage: 0.85,
+            categoryPercentage: 0.72
+          }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { position: 'top', labels: { usePointStyle: true, boxWidth: 8 } },
+          tooltip: { mode: 'index', intersect: false }
+        },
+        scales: {
+          x: { grid: { display: false } },
+          y: { beginAtZero: false, min: 50, grid: { color: '#f1f5f9' } }
+        }
+      }
+    });
+
+    // ② OUT / IN 平均スコア比較棒グラフ
+    new Chart(document.getElementById('outInAvgChart'), {
+      type: 'bar',
+      data: {
+        labels: ['OUT 平均', 'IN 平均'],
+        datasets: [{
+          label: '平均スコア',
+          data: [58.75, 56.83],
+          backgroundColor: ['#8b5cf6', '#14b8a6'],
+          borderRadius: 8,
+          barThickness: 56
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: { callbacks: { label: ctx => ` 平均: ${ctx.raw}打` } }
+        },
+        scales: {
+          x: { grid: { display: false } },
+          y: { beginAtZero: false, min: 50, max: 62, grid: { color: '#f1f5f9' } }
+        }
+      }
+    });
+
+    // ③ 男女比ドーナツグラフ
+    new Chart(document.getElementById('genderChart'), {
+      type: 'doughnut',
+      data: {
+        labels: ['男性', '女性'],
+        datasets: [{
+          data: [8, 4],
+          backgroundColor: ['#6366f1', '#2dd4bf'],
+          borderWidth: 0,
+          hoverOffset: 6
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        cutout: '66%',
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: ctx => ` ${ctx.label}: ${ctx.raw}名 (${Math.round((ctx.raw / 12) * 100)}%)`
+            }
+          }
+        }
+      }
+    });
+
+    // ④ チーム戦合計スコア比較棒グラフ
+    new Chart(document.getElementById('teamScoreChart'), {
+      type: 'bar',
+      data: {
+        labels: ['1チーム', '2チーム（優勝）', '3チーム'],
+        datasets: [{
+          label: 'チーム合計スコア',
+          data: [484, 448, 458],
+          backgroundColor: ['#a855f7', '#14b8a6', '#6366f1'],
+          borderRadius: 8,
+          barThickness: 56
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: { callbacks: { label: ctx => ` 合計: ${ctx.raw}打` } }
+        },
+        scales: {
+          x: { grid: { display: false } },
+          y: { beginAtZero: false, min: 420, max: 500, grid: { color: '#f1f5f9' } }
+        }
+      }
+    });
+
+    // テーブル検索・絞り込み・ソート
+    let sortKey = 'rank';
+    let sortAsc = true;
+
+    const searchInput = document.getElementById('searchInput');
+    const teamFilter = document.getElementById('teamFilter');
+    const tbody = document.getElementById('scoreTableBody');
+    const headers = document.querySelectorAll('#scoreTable thead th[data-key]');
+
+    function renderTable() {
+      const query = searchInput.value.trim().toLowerCase();
+      const team = teamFilter.value;
+
+      const filtered = players.filter(p => {
+        const matchName = p.name.toLowerCase().includes(query);
+        const matchTeam = team === 'all' || p.team === team;
+        return matchName && matchTeam;
+      });
+
+      filtered.sort((a, b) => {
+        const valA = a[sortKey];
+        const valB = b[sortKey];
+        if (typeof valA === 'string') {
+          return sortAsc ? valA.localeCompare(valB, 'ja') : valB.localeCompare(valA, 'ja');
+        }
+        return sortAsc ? valA - valB : valB - valA;
+      });
+
+      tbody.innerHTML = filtered.map(p => {
+        const rankBadge = p.rank === 1
+          ? '<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-indigo-100 text-indigo-700">優勝</span>'
+          : p.rank <= 3
+          ? `<span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-purple-50 text-purple-700">${p.rank}位</span>`
+          : `<span class="text-slate-600 font-medium">${p.rank}位</span>`;
+
+        const genderBadge = p.gender === '女'
+          ? '<span class="px-2 py-0.5 rounded-full text-xs font-medium bg-teal-50 text-teal-700">女</span>'
+          : '<span class="px-2 py-0.5 rounded-full text-xs font-medium bg-indigo-50 text-indigo-700">男</span>';
+
+        return `
+          <tr class="hover:bg-slate-50/80 transition-colors">
+            <td class="py-3 px-4 whitespace-nowrap">${rankBadge}</td>
+            <td class="py-3 px-4 font-bold text-slate-900 whitespace-nowrap">${p.name}</td>
+            <td class="py-3 px-4 whitespace-nowrap">
+              <span class="px-2 py-0.5 rounded-md text-xs font-medium bg-slate-100 text-slate-700">${p.team}</span>
+            </td>
+            <td class="py-3 px-3 text-center whitespace-nowrap">${genderBadge}</td>
+            <td class="py-3 px-3 text-right tabular-nums text-slate-600">${p.out}</td>
+            <td class="py-3 px-3 text-right tabular-nums text-slate-600">${p.in}</td>
+            <td class="py-3 px-3 text-right tabular-nums font-semibold text-slate-800">${p.gross}</td>
+            <td class="py-3 px-3 text-right tabular-nums text-slate-600">${p.hdcp.toFixed(1)}</td>
+            <td class="py-3 px-4 text-right tabular-nums font-extrabold text-indigo-700">${p.net.toFixed(1)}</td>
+            <td class="py-3 px-3 text-right tabular-nums text-slate-600">${p.declared}</td>
+            <td class="py-3 px-4 text-right tabular-nums text-slate-700 whitespace-nowrap">
+              <span class="font-semibold">${p.honestDiff}</span>
+              <span class="text-xs text-slate-400 ml-1">(${p.honestRank}位)</span>
+            </td>
+            <td class="py-3 px-3 text-right tabular-nums text-slate-600">${p.wave}</td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    headers.forEach(th => {
+      th.addEventListener('click', () => {
+        const key = th.dataset.key;
+        if (sortKey === key) {
+          sortAsc = !sortAsc;
+        } else {
+          sortKey = key;
+          sortAsc = true;
+        }
+        headers.forEach(h => {
+          h.classList.remove('sort-active');
+          h.querySelector('.sort-icon').textContent = '⇅';
+        });
+        th.classList.add('sort-active');
+        th.querySelector('.sort-icon').textContent = sortAsc ? '▲' : '▼';
+        renderTable();
+      });
+    });
+
+    searchInput.addEventListener('input', renderTable);
+    teamFilter.addEventListener('change', renderTable);
+    renderTable();
+
+    // フォトギャラリー ライトボックス（拡大モーダル）
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightboxImg');
+    const lightboxCaption = document.getElementById('lightboxCaption');
+    const lightboxClose = document.getElementById('lightboxClose');
+
+    function openLightbox(src, caption) {
+      lightboxImg.src = src;
+      lightboxImg.alt = caption;
+      lightboxCaption.textContent = caption;
+      lightbox.classList.remove('hidden');
+      lightbox.classList.add('flex');
+      document.body.classList.add('overflow-hidden');
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+      lightboxImg.src = '';
+      document.body.classList.remove('overflow-hidden');
+    }
+
+    document.querySelectorAll('#photoGallery figure').forEach(fig => {
+      fig.addEventListener('click', () => {
+        openLightbox(fig.dataset.src, fig.dataset.caption);
+      });
+    });
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', e => {
+      if (e.target === lightbox) closeLightbox();
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) {
+        closeLightbox();
+      }
+    });
+  </script>
+</body>
+</html>
